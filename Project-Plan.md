@@ -1,3 +1,8 @@
+Overview of the project
+- Goals
+- Type of sample
+- Type of data
+
 What is the aim of your project? What question(s) do you want to answer with your research?
 
 What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
