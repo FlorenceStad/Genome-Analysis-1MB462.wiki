@@ -1,26 +1,16 @@
-#Overview of the project
+## Overview of the project
 This repository is focused on the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses." by Zhou X et al. (2023). During the project, sequencing data will be re-analyzed to study genome structure and gene expression under heat stress, focusing mainly on chromosome 3.
 
-#Goals
-The aim of the study is to assemble (part of) the genome of Niphotrichum japonicum. This assembly will help to identify genes and mechanisms involved in heat stress response. Furthermore, the gene expression changes will be analyzed using RNA-seq data to help understand genetic mechanisms of stress tolerance.
+## Goals
+The aim of the study is to assemble (part of) the genome of Niphotrichum japonicum. This assembly will help to identify genes and mechanisms involved in heat stress response. More specifically, the projects goals is to assemble and evaluate the genome, perform gene annotation, and identify differentially expressed genes using RNA-seq data.
 
-#Samples and data
-Moss: Niphotrichum japonicum. Samples exposed to heat stress (0h, 1h, 3h, 6h, 12h) 
+## Data and samples
+The data used in this project originates from the moss _Niphotrichum japonicum_, a moss known for its ability to tolerate extreme environmental conditions. The dataset includes whole genome sequencing data generated using both Nanopore long reads and Illumina short reads, as well as RNA-seq data produced with Illumina sequencing. The RNA samples were collected at different time points during heat stress exposure (0, 1, 3, 6, and 12 hours), allowing for the analysis of gene expression changes over time. The RNA-seq data has already been trimmed, while the Illumina genomic reads require preprocessing.
 
-data types:
-Whole Genome Sequencing: Nanopore (long reads) Illumina (short reads) 
-Hi-C data (for scaffolding, not fully used here) 
-RNA-seq (Illumina, already trimmed) 
+## Workflow
+The project consists of two main parts: genome analysis and RNA-seq analysis, as well as some quality control and pre-processing. 
 
-FASTQ (raw reads), FASTA (genome), BAM (mapped reads), Count tables 
-
-Larges files will be stored on UPPMAX, and compressed fromats will be used to save space. 
-
-
-
-
-#Main steps of the project
-##Quality control and Read preprocessing
+### Quality control and Read preprocessing
 
 Step: Quality control
 Input: FASTQ files
@@ -36,7 +26,7 @@ QC → check read quality
 Trimming → remove adapters/low-quality bases
 
 
-##Genome analysis (assembly + annotation)
+### Genome analysis (assembly + annotation)
 1. Raw reads (Nanopore + Illumina)
 2. Quality control (FastQC)
 3. Trim Illumina reads (Trimmomatic)
@@ -61,7 +51,7 @@ Hi-C → organize genome into chromosomes
 Annotation → identify genes/functions
 
 
-##RNA-seq analysis (gene expression under heat stress)
+### RNA-seq analysis (gene expression under heat stress)
 1. RNA-seq reads (already trimmed)
 2. Quality control
 3. Map reads to genome
@@ -87,7 +77,7 @@ DE analysis → find upregulated genes
 
 
 
-#Time frame and checkpoints
+## Time frame and checkpoints
 10/4 - Project plan finished 
 15–16/4 - Genome assembly 
 21/4 - Polishing & evaluation 
@@ -112,7 +102,7 @@ Mapping large datasets = slow
 
 
 
-#Data organisation
+## Data organisation
 The directory will be structured. Rae data will be kepts unchanged, scripts will be stored on GitHub. Keeping results clearly separeted.
 The metadeta will be fined in SRA in the NCVI database, paper and SraRunTable.
 
