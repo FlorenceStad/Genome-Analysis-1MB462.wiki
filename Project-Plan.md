@@ -1,28 +1,60 @@
-### ## # Overview of the project
+#Overview of the project
+This repository is focused on the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses." by Zhou X et al. (2023). During the project, sequencing data will be re-analyzed to study genome structure and gene expression under heat stress, focusing mainly on chromosome 3.
+
+#Goals
+The aim of the study is to assemble (part of) the genome of Niphotrichum japonicum. This assembly will help to identify genes and mechanisms involved in heat stress response. Furthermore, the gene expression changes will be analyzed using RNA-seq data to help understand genetic mechanisms of stress tolerance.
+
+#Samples and data
+Moss: Niphotrichum japonicum. Samples exposed to heat stress (0h, 1h, 3h, 6h, 12h) 
+
+data types:
+Whole Genome Sequencing: Nanopore (long reads) Illumina (short reads) 
+Hi-C data (for scaffolding, not fully used here) 
+RNA-seq (Illumina, already trimmed) 
+
+FASTQ (raw reads), FASTA (genome), BAM (mapped reads), Count tables 
+
+Larges files will be stored on UPPMAX, and compressed fromats will be used to save space. 
 
 
 
 
+#Main steps of the project
+##Quality control and Read preprocessing
+First step is to quality control and to preprocess the reads. With the purpose of assessing reads quality, and removing adapters and low-quality reads.
+Software used is FastQC and Trimmomatic. The input id the raw FASTQ files, and output are the trimmed FASTQ.
+
+##Genome analysis (assembly + annotation)
+The next step is to assemble the genome , correct sequencing errors as well as annotations. The annotations will help to identify genes and their functions. This will be evaluated for completeness. 
+Software used is Flye, Pilon, Busco for evalutation, as well as BRAKER2 for the annotation. The inputs are the long reads which will be made contigs in fasta format. From the polising, the assembly will be used to make a improved genome.  
+The annotation is the input genome+RNA data and the output is the gene predictions and functional anotations. 
+
+This will take time, the genome assambly will take alleast 5h. The polishing will also take a long time. 12h.
+
+##RNA-seq analysis (gene expression under heat stress)
+After the genome analysis, mapping of the RNA-seq will be done. The purpose is to align reads to genome. 
+Software used for mapping is HISAT2/STAR where RNA FASTQ + genome is imported to be exported as BAM files.
+
+These gene expression BAM files will be quantified with a feauturesCounts, long time! As well as analysed with differential expression analysis to identify the gened ivloved in heat stress. With DESeq2, a lift od the DE genes will be produced. 
+
+
+#Time frame and checkpoints
+10/4 - Project plan finished 
+15–16/4 - Genome assembly 
+21/4 - Polishing & evaluation 
+24/4 - Genome masking 
+28/4–5/5 - Annotation 
+8/5 - RNA preprocessing 
+11/5 - RNA mapping 
+13/5 - Read counting 
+19/5 - Differential expression 
+22/5 - Wiki finalization 
+26/5 - Presentation 
+
+
+#Data organisation
+The directory will be structured. Rae data will be kepts unchanged, scripts will be stored on GitHub. Keeping results clearly separeted.
 
 
 
 
-
-
-- Goals
-- Type of sample
-- Type of data
-
-What is the aim of your project? What question(s) do you want to answer with your research?
-
-What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
-
-What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyse the data?
-
-What types of data will you be handling? How much space do you need in order to store the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)
-
-How will you organise your data? (see “Project Organization”)
-
-What data can I use, what is the most important information, such at data type (RNA-seq, Whole Genome Sequencing, short-reads/long-reads, etc), the biological source (tissue, sample, etc)
-How was it generated (type of libraries, special adapters, potential issues, etc). 
-These details will determine the choice of certain analyses or software over others.
