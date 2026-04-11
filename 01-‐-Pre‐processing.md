@@ -13,7 +13,8 @@ Overall, the results indicate that the sequencing data are of high quality and s
 |------|------|
 |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/affce24d-25ee-4ab0-b24c-04e56c2469cf" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/7d49949d-05a9-4c92-863d-5aefe6016d6f" />|
 |a) Per base sequence quality of whole genome|b) Per base sequence quality of Chromosome 3|
-Figure 1a-b. The per base seqeuence quality from multiQC of the whole genome R1 and R2, as well as for the chromsome 3 R1 and R2.
+
+Figure 1a-b. The per base sequence quality from multiQC of the whole genome R1 and R2, as well as for the chromosome 3 R1 and R2.
 
 # 2. Trimming and Quality Control
 Chromosome 3 pre-processing was done by first trimming the read ends using Trimmomatic. Afterwards, quality assessment using FastQC was preformed. The report indicated... which means that...
