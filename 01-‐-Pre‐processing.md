@@ -18,7 +18,7 @@ Figure 1. MultiQC summary of raw sequencing quality control for (a) whole genome
 
 |Whole Genome|Chromosome 3|
 |------|------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/cb9b96a8-3ed6-49bc-a6fd-1dc92ca35fc8" /> |<img width="914" height="607" alt="image" src="https://github.com/user-attachments/assets/91d5023c-e080-4477-84ed-204750068873" />|
+|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/cb9b96a8-3ed6-49bc-a6fd-1dc92ca35fc8" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/91d5023c-e080-4477-84ed-204750068873" />|
 |a) Adaptor content in whole genome|b) Adaptor content of Chromosome 3|
 
 Figure 2. MultiQC summary of raw sequencing quality control for (a) whole genome and (b) chromosome 3 datasets. The plots show adaptor content for both read pairs (R1 and R2).
