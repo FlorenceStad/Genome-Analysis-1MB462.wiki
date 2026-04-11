@@ -9,6 +9,9 @@ No significant adapter contamination was detected, indicating that most reads ar
 
 Overall, the results indicate that the sequencing data are of high quality and suitable for downstream preprocessing and analysis.
 
+<img width="911" height="608" alt="image" src="https://github.com/user-attachments/assets/7aecdad7-d6f7-482a-a190-0c828fa60288" />
+
+
 
 # 2. Trimming and Quality Control
 Chromosome 3 pre-processing was done by first trimming the read ends using Trimmomatic. Afterwards, quality assessment using FastQC was preformed. The report indicated... which means that...
