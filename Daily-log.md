@@ -7,7 +7,7 @@ I did a head start of the project and set up the overall directory structure, as
 Finalized the project plan. Began pre-processing by running FastQC on the raw whole-genome sequencing data. I also explored the chromosome 3 datasets for downstream analysis.
 
 **April 9th**
-I Encountered issues with insufficient time allocations for my SLURM jobs, which caused the both the FastQC and Trimmomatic pre-processing step to terminate prematurely. As a result, both these jobs had to be rerun with extended time limits and adjusted resource allocations. This highlighted the importance of estimating computational requirements more carefully.
+I encountered issues with insufficient time allocations for my SLURM jobs, which caused the both the FastQC and Trimmomatic pre-processing step to terminate prematurely. As a result, both these jobs had to be rerun with extended time limits and adjusted resource allocations. This highlighted the importance of estimating computational requirements more carefully.
 
 **April 10th**
 Inspected the FastQC reports for the whole-genome dataset. The results indicated generally high sequence quality, with a slight decrease in quality towards the 3' ends of the reads, which is expected for Illumina sequencing data. No major adapter contamination was observed.
