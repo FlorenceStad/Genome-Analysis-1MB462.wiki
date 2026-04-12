@@ -1,4 +1,4 @@
-The first part of this project is the pre-processing.
+The first part of this project is the pre-processing. Quality control and preprocessing were performed on both chromosome 3 and whole genome Illumina datasets. However, subsequent analyses primarily focused on chromosome 3 due to computational constraints.
 
 # 1. Initial Quality Control
 Quality assessment of raw sequencing data was performed using FastQC on both whole genome and chromosome 3 Illumina datasets. The purpose of this step was to evaluate the overall quality of the reads and identify potential issues prior to downstream analysis. The results are summarized in Figure 1 and 2.
