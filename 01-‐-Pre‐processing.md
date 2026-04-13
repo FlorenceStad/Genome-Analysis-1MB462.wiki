@@ -1,9 +1,12 @@
 The first part of this project is the pre-processing. Quality control was and preprocessing as well as post-trimming quality control were performed on chromosome 3 datasets. A quality control was also done on the whole genome dataset, however, subsequent analyses primarily focused on chromosome 3 due to computational constraints.
 
-# 0. Data organization and symlinks
+# 0. Data organization and version control
 
 The raw sequencing data were organized using symbolic links pointing to the original project storage directory: /proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/
 
+All analyses were performed using these linked files without modifying the original datasets.
+
+Version control was implemented using Git to track all analysis scripts and project documentation.
 A `.gitignore` file was used to exclude:
 
 - Large sequencing data files
@@ -47,7 +50,16 @@ Figure 2. MultiQC summary of raw sequencing quality control for (a) whole genome
 # 2. Trimming and Quality Control
 Chromosome 3 preprocessing was performed using Trimmomatic to remove adapter sequences and low-quality bases from read ends. This was followed by a second FastQC analysis to evaluate the effect of trimming.
 
-The results indicate an overall improvement in read quality after trimming, with reduced quality deterioration towards the 3’ ends and negligible adapter contamination. This confirms that the trimming step successfully improved the dataset for downstream analysis.
+Trimming was performed using a sliding window approach (4:20) and a minimum read length threshold of 50 bp. The process was executed using 2 CPU cores.
+
+The trimming statistics were as follows:
+- Input read pairs: 20,979,851  
+- Both reads surviving: 19,912,710 (94.91%)  
+- Forward only surviving: 539,299 (2.57%)  
+- Reverse only surviving: 401,084 (1.91%)  
+- Dropped pairs: 126,758 (0.60%)
+
+These results indicate that the majority of reads were retained after trimming, confirming that the original dataset was of high quality and required only minimal preprocessing. The post-trimming FastQC analysis showed improved read quality, with reduced quality decline towards the 3’ ends and negligible adapter contamination.
 
 Whole genome data was not further processed beyond the initial quality control step, as the analysis was focused on chromosome 3.
 
