@@ -6,7 +6,9 @@ Although whole genome data was not used further in the final analysis due to com
 
 
 # 1. Initial Quality Control
-Quality assessment of raw sequencing data was performed using FastQC on both whole genome and chromosome 3 Illumina datasets. The purpose of this step was to evaluate the overall quality of the reads and identify potential issues prior to downstream analysis. The results are summarized in Figure 1 and 2.
+Quality assessment of raw sequencing data was performed using FastQC on both whole genome and chromosome 3 Illumina datasets. The purpose of this step was to evaluate the overall quality of the reads and identify potential issues prior to downstream analysis. The results are summarized in Figure 1 and 2. 
+
+Only paired-end reads (R1 and R2) were used for all analyses. Singleton/unpaired reads were excluded because downstream tools in the pipeline (including alignment and assembly-related steps) rely on properly paired reads for accurate mapping, improved alignment confidence, and reduced ambiguity in genome reconstruction.
 
 The FastQC reports showed high overall sequence quality for both datasets. The per base sequence quality remained within the high-quality range (Phred score >30) across most of the read length, with a slight decrease observed towards the 3’ ends of the reads. This pattern is typical for Illumina sequencing data.
 
@@ -38,16 +40,16 @@ Whole genome data was not further processed beyond the initial quality control s
 
 |R1|R2|
 |------|------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/27700d1f-7bd2-4fd2-b60f-c11f96899fac" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/27c71478-86bb-405e-8041-6b7c4afbb721" />|
+|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/5b1bfad6-cd67-47ed-89c0-cf766994fcd5" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/7dbc55c4-7320-4bc7-b26f-831cae530090" />|
 |a) Per base sequence quality of R1 after trimming|b) Per base sequence quality of R2 after trimming|
 
-Figure 3. FastQC summary of post-trimming quality control for (a) R1 and (b) R2. The plots show per base sequence quality and adapter content for both read pairs. An overall improvement in sequence quality is observed, with reduced quality drop at the 3’ ends and negligible adapter contamination.
+Figure 3. FastQC summary of post-trimming quality control for (a) R1 and (b) R2 paired-end reads. The plots show per base sequence quality and adapter content for both read pairs. An overall improvement in sequence quality is observed, with reduced quality drop at the 3’ ends and negligible adapter contamination.
 
 |R1|R2|
 |------|------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/4e731a5a-5418-49ee-b838-97031356d813" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/2d826a1d-f6fc-488e-89ff-8ad7c51cebc4" />|
+|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/bb13dc5f-794a-44d8-9b51-3fae857bc4da" /> |<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/5327be7d-a0b4-47f0-b8af-3bad2da6ad2b" />|
 |a) Adaptor content in R1|b) Adaptor content of R2|
 
-Figure 4. FastQC summary of post-trimming quality control for (a) R1 and (b) R2 datasets. 
+Figure 4. FastQC summary of post-trimming quality control for (a) R1 and (b) R2 paired-end reads. The plots show adapter content for both read pairs.
 
 
