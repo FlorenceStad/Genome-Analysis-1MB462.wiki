@@ -56,7 +56,7 @@ The preprocessing stage is now complete, and the project is ready for genome ass
 ---
 
 **April 13th**
-Focused on strengthening the project structure and ensuring consistency across the Git repository and analysis directory. The directory organization was reviewed and refined to ensure a clear separation between scripts, analysis outputs, and raw input data, supporting a reproducible workflow. Also updated the .gitignore.
+Work focused on organizing the Git repository and refining the project directory structure to ensure consistency and a clean workflow. Also updated the .gitignore.
 
-In parallel, the genome assembly workflow was initiated. A Flye assembly was started for the chromosome 3 Nanopore dataset as part of the long-read assembly step in the pipeline. Additionally, alignment preparation for downstream analysis was performed by preparing a BWA script for mapping Illumina reads back to the assembled genome. 
+The genome assembly workflow was initiated by starting a Flye run for the chromosome 3 Nanopore dataset. Additionally, a BWA alignment script was also prepared for downstream mapping of Illumina reads to the assembled genome.
  
