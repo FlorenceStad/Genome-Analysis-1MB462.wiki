@@ -1,9 +1,18 @@
 The first part of this project is the pre-processing. Quality control was and preprocessing as well as post-trimming quality control were performed on chromosome 3 datasets. A quality control was also done on the whole genome dataset, however, subsequent analyses primarily focused on chromosome 3 due to computational constraints.
 
+# 0. Data organization and symlinks
+
+The raw sequencing data were organized using symbolic links pointing to the original project storage directory: /proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/
+
+A `.gitignore` file was used to exclude:
+
+- Large sequencing data files
+- Intermediate analysis outputs
+- Tool-generated results
+
+This ensures that the repository remains clean, lightweight, and focused on reproducible code rather than large data storage.
+
 ---
-
-Although whole genome data was not used further in the final analysis due to computational constraints, it was included in this initial quality assessment for completeness and to evaluate its potential for future large-scale analyses.
-
 
 # 1. Initial Quality Control
 Quality assessment of raw sequencing data was performed using FastQC on both whole genome and chromosome 3 Illumina datasets. The purpose of this step was to evaluate the overall quality of the reads and identify potential issues prior to downstream analysis. The results are summarized in Figure 1 and 2. 
@@ -13,6 +22,8 @@ Only paired-end reads (R1 and R2) were used for all analyses. Singleton/unpaired
 The FastQC reports showed high overall sequence quality for both datasets. The per base sequence quality remained within the high-quality range (Phred score >30) across most of the read length, with a slight decrease observed towards the 3’ ends of the reads. This pattern is typical for Illumina sequencing data.
 
 No significant adapter contamination was detected, and GC content distributions followed an approximately normal pattern, suggesting no major biases or contamination in either dataset.
+
+Although whole genome data was not used further in the final analysis due to computational constraints, it was included in this initial quality assessment for completeness and to evaluate its potential for future large-scale analyses.
 
 Overall, the results indicate that the sequencing data are of high quality and suitable for downstream analysis.
 
@@ -30,6 +41,8 @@ Figure 1. MultiQC summary of raw sequencing quality control for (a) whole genome
 |a) Adaptor content in whole genome|b) Adaptor content of Chromosome 3|
 
 Figure 2. MultiQC summary of raw sequencing quality control for (a) whole genome and (b) chromosome 3 datasets. The plots show adaptor content for both read pairs (R1 and R2 for chr3, and F1 and R2 for wg).
+
+--- 
 
 # 2. Trimming and Quality Control
 Chromosome 3 preprocessing was performed using Trimmomatic to remove adapter sequences and low-quality bases from read ends. This was followed by a second FastQC analysis to evaluate the effect of trimming.
