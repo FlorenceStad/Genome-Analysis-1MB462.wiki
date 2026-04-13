@@ -8,11 +8,15 @@ Initial project planning was also started.
 
 Whole-genome and chromosome 3 sequencing data were organized into the project’s `data/raw_data/` directory to ensure a consistent and reproducible workflow. 
 
+---
+
 **April 8th**
 Finalized the project plan and began preprocessing of sequencing data.
 
 - FastQC was run on raw whole-genome sequencing data to assess initial read quality.
 - Chromosome 3 datasets were explored for downstream analysis.
+
+---
 
 **April 9th**
 Encountered issues related to insufficient SLURM job time allocations, which caused preprocessing jobs (FastQC and Trimmomatic) to terminate prematurely.
@@ -20,6 +24,8 @@ Encountered issues related to insufficient SLURM job time allocations, which cau
 Jobs were subsequently adjusted with increased runtime and rerun successfully.
 
 This highlighted the importance of appropriate resource estimation for computational workloads.
+
+---
 
 **April 10th**
 FastQC results for whole-genome data were inspected.
@@ -35,6 +41,8 @@ Chromosome 3 preprocessing was initiated:
 
 All preprocessing steps were validated and organized within the project structure under `analysis/01_preprocessing/`.
 
+---
+
 **April 12th** 
 All preprocessing workflows were successfully completed and verified.
 
@@ -45,5 +53,8 @@ Quality control results were reviewed to confirm improvements after trimming.
 
 The preprocessing stage is now complete, and the project is ready for genome assembly and downstream analysis steps.
 
+---
 
+**April 13th**
+Flye was started. 
  
