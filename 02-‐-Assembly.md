@@ -42,6 +42,12 @@ The QUAST analysis showed the following key metrics:
 Comparison between the draft and polished assembly indicates:
 - (improvement här)
 
+| Metric | Flye | Pilon |
+| :--- | :--- | :--- |
+| Contigs | X | X |
+| N50 | X | X |
+| Total lenght | X | X |
+
 ---
 
 # 5. BUSCO
