@@ -1,13 +1,13 @@
 The second part of this project focused on genome assembly, polishing, and quality evaluation of the chromosome 3 dataset.
 
-# 1. Genome Assembly (Flye)
+# 1. Genome Assembly 
 Genome assembly was performed using Flye, a de novo assembler designed for long-read sequencing data such as Nanopore. Flye was chosen as it is robust and efficient for Nanopore long-read assemblies of eukaryotic genomes. 
 
 The assembly was generated using Nanopore reads for chromosome 3. Flye constructs contigs by building a repeat graph and resolving complex genomic regions using long-read information. The resulting assembly represents a draft genome sequence, which may still contain sequencing errors due to the error rate in Nanopore reads.
 
 ---
 
-# 2. Read Alignment (BWA)
+# 2. Read Alignment 
 To improve the accuracy of the assembly, trimmed Illumina paired-end reads were mapped back to the Flye assembly using BWA.
 
 Only paired-end reads were used in this step to be able to generate reliable alignments and accurate error correction. The resulting alignments were processed into sorted and indexed BAM files using Samtools.
@@ -16,7 +16,7 @@ These alignments are later used as the basis for identifying discrepancies betwe
 
 ---
 
-# 3. Assembly Polishing (Pilon)
+# 3. Assembly Polishing 
 Assembly polishing was performed using Pilon, which uses aligned Illumina reads to correct sequencing errors in the draft assembly.
 
 Pilon identified and corrected multiple types of errors, including:
@@ -30,7 +30,7 @@ The polished assembly represents an improved version of the genome with higher b
 
 ---
 
-# 4. Assembly Quality Evaluation (QUAST)
+# 4. Assembly Quality Evaluation 
 QUAST was used to evaluate assembly quality metrics such as contiguity, total assembly length, and N50. Comparisons between the Flye assembly and the polished assembly allow assessment of improvements introduced by Pilon.
 
 The QUAST analysis showed the following key metrics:
