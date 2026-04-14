@@ -8,15 +8,32 @@ The assembly was generated using Nanopore reads for chromosome 3. Flye construct
 ---
 
 # 2. Read Alignment (BWA)
+To improve the accuracy of the assembly, trimmed Illumina paired-end reads were mapped back to the Flye assembly using BWA.
+
+Only paired-end reads were used in this step to be able to generate reliable alignments and accurate error correction. The resulting alignments were processed into sorted and indexed BAM files using Samtools.
+
+These alignments are later used as the basis for identifying discrepancies between the assembly and high-accuracy short reads.
 
 ---
 
 # 3. Assembly Polishing (Pilon)
+Assembly polishing was performed using Pilon, which uses aligned Illumina reads to correct sequencing errors in the draft assembly.
+
+Pilon identified and corrected multiple types of errors, including:
+- Single nucleotide polymorphisms (SNPs)
+- Small insertions and deletions (indels)
+- Local misassemblies
+
+While most regions were successfully corrected, some local continuity breaks could not be resolved (“NoSolution”), likely due to insufficient read support or ambiguous alignments. This is however expected in complex genomic regions.
+
+The polished assembly represents an improved version of the genome with higher base-level accuracy.
 
 ---
 
 # 4. Assembly Quality Evaluation (QUAST)
+QUAST was used to evaluate assembly quality metrics such as contiguity, total assembly length, and N50. Comparisons between the Flye assembly and the polished assembly allow assessment of improvements introduced by Pilon.
 
 ---
 
 # 5. BUSCO
+BUSCO analysis was performed to assess genome completeness based on conserved single-copy orthologs.
