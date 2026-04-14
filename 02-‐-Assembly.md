@@ -6,12 +6,12 @@ Genome assembly was performed using Flye, a de novo assembler designed for long-
 The assembly was generated using Nanopore reads for chromosome 3. Flye constructs contigs by building a repeat graph and resolving complex genomic regions using long-read information. The resulting assembly represents a draft genome sequence, which may still contain sequencing errors due to the error rate in Nanopore reads.
 
 The resulting assembly statistics:
-Total length:   16991439
-Fragments:      58
-Fragments N50:  1699407
-Largest frg:    2923718
-Scaffolds:      0
-Mean coverage:  576
+- Total length:   16991439
+- Fragments:      58
+- Fragments N50:  1699407
+- Largest frg:    2923718
+- Scaffolds:      0
+- Mean coverage:  576
 
 ---
 
