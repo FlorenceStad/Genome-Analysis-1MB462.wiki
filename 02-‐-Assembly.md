@@ -22,6 +22,25 @@ Only paired-end reads were used in this step to be able to generate reliable ali
 
 These alignments are later used as the basis for identifying discrepancies between the assembly and high-accuracy short reads.
 
+[flst8788@pelle2 bwa_chr3]$ samtools flagstat aln.sorted.bam
+39930928 + 0 in total (QC-passed reads + QC-failed reads)
+39825420 + 0 primary
+0 + 0 secondary
+105508 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+39782828 + 0 mapped (99.63% : N/A)
+39677320 + 0 primary mapped (99.63% : N/A)
+39825420 + 0 paired in sequencing
+19912710 + 0 read1
+19912710 + 0 read2
+39101922 + 0 properly paired (98.18% : N/A)
+39650872 + 0 with itself and mate mapped
+26448 + 0 singletons (0.07% : N/A)
+427422 + 0 with mate mapped to a different chr
+358526 + 0 with mate mapped to a different chr (mapQ>=5)
+[flst8788@pelle2 bwa_chr3]$
+
 ---
 
 # 3. Assembly Polishing 
