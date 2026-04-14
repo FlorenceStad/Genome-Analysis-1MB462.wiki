@@ -33,7 +33,26 @@ The polished assembly represents an improved version of the genome with higher b
 # 4. Assembly Quality Evaluation (QUAST)
 QUAST was used to evaluate assembly quality metrics such as contiguity, total assembly length, and N50. Comparisons between the Flye assembly and the polished assembly allow assessment of improvements introduced by Pilon.
 
+The QUAST analysis showed the following key metrics:
+
+- Number of contigs:
+- N50:
+- Total assembly length:
+
+Comparison between the draft and polished assembly indicates:
+- (improvement här)
+
 ---
 
 # 5. BUSCO
 BUSCO analysis was performed to assess genome completeness based on conserved single-copy orthologs.
+
+BUSCO results:
+
+- Complete:
+- Single-copy:
+- Duplicated:
+- Fragmented:
+- Missing:
+
+These results indicate that the assembly is 
