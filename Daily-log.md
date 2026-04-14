@@ -61,4 +61,8 @@ Work focused on organizing the Git repository and refining the project directory
 The Flye assembly was completed and Illumina reads were successfully aligned to the assembled genome using BWA. The resulting alignments were processed into sorted BAM files for downstream analysis.
 
 Assembly polishing using Pilon was initiated to correct sequencing errors in the draft assembly based on the Illumina data.
- 
+
+--- 
+
+***April 14th*** 
+FastQC analysis was extended to chromosome 3 Hi-C and Nanopore reads, and output files were reorganized into dedicated subdirectories to maintain a consistent preprocessing structure.
