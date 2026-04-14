@@ -64,5 +64,7 @@ Assembly polishing using Pilon was initiated to correct sequencing errors in the
 
 --- 
 
-***April 14th*** 
+**April 14th***
 FastQC analysis was extended to chromosome 3 Hi-C and Nanopore reads, and output files were reorganized into dedicated subdirectories to maintain a consistent preprocessing structure.
+
+Mostly worked on discussing and summarizing the annotation steps and results. 
