@@ -1,3 +1,3 @@
 Repatmasking
 
-braker2
+rna mapping inför braker2
