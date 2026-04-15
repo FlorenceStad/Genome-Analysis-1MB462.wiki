@@ -34,6 +34,7 @@ The first step is quality control of the sequencing reads using FastQC. This ste
 ## Genome analysis (assembly + annotation)
 The genome assembly will then be performed using long-read Nanopore data with the software Flye. This step generates contigs representing the genome sequence. Since long reads may contain errors, the assembly will be polished using Pilon together with the Illumina reads to improve accuracy. The quality of the assembled genome will then be evaluated using tools such as Quast and BUSCO, which provide metrics on completeness and correctness. Prior to structural annotation, repetitive elements in the genome will be identified and masked using RepeatMasker. This step is important to avoid incorrect gene predictions and reduce computational complexity in downstream analyses. 
 
+
 ## RNA-seq analysis (gene expression under heat stress)
 After obtaining an assembly, genome annotation will be carried out using BRAKER2, which integrates RNA-seq data to predict gene structures, followed by functional annotation with tools such as eggNOG-mapper. This step allows for the identification of genes and their potential functions.
 
