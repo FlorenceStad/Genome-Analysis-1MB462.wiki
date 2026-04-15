@@ -1,4 +1,4 @@
-The second part of this project focused on genome assembly, polishing, and quality evaluation of the chromosome 3 dataset.
+The second part of this project focused on genome assembly, polishing, and quality evaluation of the chromosome 3 dataset. The workflow included de novo assembly using long-read sequencing data, short-read mapping for error correction, and finally an evaluation of assembly quality and completeness.
 
 # 1. Genome Assembly 
 Genome assembly was performed using Flye, a de novo assembler designed for long-read sequencing data such as Nanopore. Flye was chosen as it is robust and efficient for Nanopore long-read assemblies of eukaryotic genomes. 
@@ -6,40 +6,30 @@ Genome assembly was performed using Flye, a de novo assembler designed for long-
 The assembly was generated using Nanopore reads for chromosome 3. Flye constructs contigs by building a repeat graph and resolving complex genomic regions using long-read information. The resulting assembly represents a draft genome sequence, which may still contain sequencing errors due to the error rate in Nanopore reads.
 
 The resulting assembly statistics:
-- Total length:   16991439
-- Fragments:      58
-- Fragments N50:  1699407
-- Largest frg:    2923718
-- Scaffolds:      0
-- Mean coverage:  576
+- Total length: 16,991,439 bp
+- Number of Fragments (contigs): 58
+- Fragments N50: 1,699,407 bp
+- Largest Fragment (contig): 2,923,718 bp
+- Scaffolds: 0
+- Mean coverage: 576x
+
+These results indicate that the assembly is relatively contiguous for a chromosome-scale dataset, with a small number of large contigs and high sequencing coverage supporting assembly confidence.
 
 ---
 
 # 2. Read Alignment 
-To improve the accuracy of the assembly, trimmed Illumina paired-end reads were mapped back to the Flye assembly using BWA.
+To improve the accuracy of the assembly, trimmed Illumina paired-end reads were mapped back to the Flye assembly using BWA. Only paired-end reads were used in this step to be able to generate reliable alignments and accurate error correction. 
 
-Only paired-end reads were used in this step to be able to generate reliable alignments and accurate error correction. The resulting alignments were processed into sorted and indexed BAM files using Samtools.
+The resulting alignments were processed into sorted and indexed BAM files using Samtools. These alignments are later used as the basis for identifying discrepancies between the high-accuracy short reads and the long-read assembly.
 
-These alignments are later used as the basis for identifying discrepancies between the assembly and high-accuracy short reads.
+Alignment statistics (BWA/samtools flagstat):
+- Total reads: 39,930,928
+- Mapped reads: 99.63%
+- Properly paired: 98.18%
+- Singletons: 0.07%
+- Reads with mate mapped to different contig: ~1.1%
 
-[flst8788@pelle2 bwa_chr3]$ samtools flagstat aln.sorted.bam
-39930928 + 0 in total (QC-passed reads + QC-failed reads)
-39825420 + 0 primary
-0 + 0 secondary
-105508 + 0 supplementary
-0 + 0 duplicates
-0 + 0 primary duplicates
-39782828 + 0 mapped (99.63% : N/A)
-39677320 + 0 primary mapped (99.63% : N/A)
-39825420 + 0 paired in sequencing
-19912710 + 0 read1
-19912710 + 0 read2
-39101922 + 0 properly paired (98.18% : N/A)
-39650872 + 0 with itself and mate mapped
-26448 + 0 singletons (0.07% : N/A)
-427422 + 0 with mate mapped to a different chr
-358526 + 0 with mate mapped to a different chr (mapQ>=5)
-[flst8788@pelle2 bwa_chr3]$
+These results indicate a very high mapping rate, suggesting strong agreement between the Illumina reads and the assembled genome. This supports the correctness of the assembly at the base level and provides a strong foundation for polishing.
 
 ---
 
