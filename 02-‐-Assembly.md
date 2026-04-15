@@ -36,64 +36,41 @@ These results indicate a very high mapping rate, suggesting strong agreement bet
 # 3. Assembly Polishing 
 Assembly polishing was performed using Pilon, which uses aligned Illumina reads to correct sequencing errors in the draft assembly.
 
-Pilon identified and corrected multiple types of errors, including:
+Pilon primarily improves base-level accuracy by correcting:
 - Single nucleotide polymorphisms (SNPs)
 - Small insertions and deletions (indels)
 - Local misassemblies
 
-While most regions were successfully corrected, some local continuity breaks could not be resolved (“NoSolution”), likely due to insufficient read support or ambiguous alignments. This is however expected in complex genomic regions.
+The polished assembly retained the same overall structure (same number of contigs), but showed improved sequence accuracy and minor adjustments in contig lengths. Some local regions could not be resolved by Pilon (“NoSolution”), likely due to insufficient read support or repetitive genomic structure. This is expected in complex genomic regions and does not necessarily indicate errors in the assembly pipeline.
 
-The polished assembly represents an improved version of the genome with higher base-level accuracy.
+**Coverage during polishing**
+- Mean frags coverage: 286x
+- Mean total coverage: 286x
 
-Mean frags coverage: 286
-Mean total coverage: 286
+The high coverage indicates strong short-read support for polishing, which increases confidence in the corrected assembly.
 
 ---
 
 # 4. Assembly Quality Evaluation 
-QUAST was used to evaluate assembly quality metrics such as contiguity, total assembly length, and N50. Comparisons between the Flye assembly and the polished assembly allow assessment of improvements introduced by Pilon.
+Assembly quality was evaluated using QUAST by comparing the draft Flye assembly and the polished Pilon assembly. This allows assessment of whether polishing improves structural or contiguity-based metrics.
 
 The QUAST analysis showed the following key metrics:
 
-- Number of contigs:
-- N50:
-- Total assembly length:
-
-[flst8788@pelle1 quast_chr3]$ cat report.txt
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-Assembly                    assembly   pilon_chr3
-# contigs (>= 0 bp)         58         58
-# contigs (>= 1000 bp)      57         57
-# contigs (>= 5000 bp)      52         52
-# contigs (>= 10000 bp)     49         50
-# contigs (>= 25000 bp)     37         37
-# contigs (>= 50000 bp)     26         26
-Total length (>= 0 bp)      16991439   17023506
-Total length (>= 1000 bp)   16990797   17022864
-Total length (>= 5000 bp)   16975344   17007407
-Total length (>= 10000 bp)  16950416   16992448
-Total length (>= 25000 bp)  16738608   16770309
-Total length (>= 50000 bp)  16371994   16403141
-# contigs                   58         58
-Largest contig              2923718    2929087
-Total length                16991439   17023506
-GC (%)                      41.93      41.76
-N50                         1699407    1702741
-N90                         255394     255851
-auN                         1512263.8  1515186.5
-L50                         4          4
-L90                         15         15
-# N's per 100 kbp           0.00       0.00
-
-Comparison between the draft and polished assembly indicates:
-- (improvement här)
-
 | Metric | Flye | Pilon |
 | :--- | :--- | :--- |
-| Contigs | X | X |
-| N50 | X | X |
-| Total lenght | X | X |
+| Number of Contigs | 58 | 58 |
+| Total lenght (bp) | 16,991,439 | 17,023,506 |
+| Largest contig (bp) | 2,923,718 | 2,929,087 |
+| N50 (bp) | 1,699,407 | 1,702,741 |
+| GC 8%) | 41,93 | 41,76 |
+
+The polished assembly shows only minor changes compared to the draft assembly:
+- Slight increase in total assembly length (~32 kb)
+- Slight improvement in N50 (~3 kb increase)
+- Small increase in largest contig size
+- No change in number of contigs
+
+These results indicate that Pilon did not alter the structural organization of the assembly, but instead refined base-level accuracy and resolved small local errors. This is expected, as polishing tools typically do not perform large-scale structural modifications.
 
 ---
 
