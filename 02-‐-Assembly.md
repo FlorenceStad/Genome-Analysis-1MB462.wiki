@@ -8,8 +8,8 @@ The assembly was generated using Nanopore reads for chromosome 3. Flye construct
 The resulting assembly statistics:
 - Total length: 16,991,439 bp
 - Number of Fragments (contigs): 58
-- Fragments N50: 1,699,407 bp
-- Largest Fragment (contig): 2,923,718 bp
+- N50: 1,699,407 bp
+- Largest contig: 2,923,718 bp
 - Scaffolds: 0
 - Mean coverage: 576x
 
@@ -59,10 +59,10 @@ The QUAST analysis showed the following key metrics:
 | Metric | Flye | Pilon |
 | :--- | :--- | :--- |
 | Number of Contigs | 58 | 58 |
-| Total lenght (bp) | 16,991,439 | 17,023,506 |
+| Total length (bp) | 16,991,439 | 17,023,506 |
 | Largest contig (bp) | 2,923,718 | 2,929,087 |
 | N50 (bp) | 1,699,407 | 1,702,741 |
-| GC 8%) | 41,93 | 41,76 |
+| GC 8% | 41,93 | 41,76 |
 
 The polished assembly shows only minor changes compared to the draft assembly:
 - Slight increase in total assembly length (~32 kb)
@@ -88,4 +88,4 @@ BUSCO results:
 
 The low BUSCO completeness is not unexpected, as this dataset represents only chromosome 3 rather than a complete genome. BUSCO is designed to evaluate genome completeness across whole genomes, and therefore a large proportion of conserved genes are absent simply because they are located on other chromosomes.
 
-The presence of a small fraction of complete BUSCOs confirms that the assembly contains biologically meaningful gene content, while the high proportion of missing BUSCOs reflects the partial nature of the dataset rather than poor assembly quality.
+The presence of complete BUSCOs indicates that gene-containing regions are correctly assembled, despite the dataset representing only a partial genome. While the high proportion of missing BUSCOs reflects the partial nature of the dataset rather than poor assembly quality.
