@@ -36,15 +36,15 @@ The metadata of the project will be obtained from public databases such as the N
 A clear and consistent directory structure will be used to organize the project. Data, results, scripts, and metadata will be stored in separate folders to ensure that the workflow remains structured and easy to follow. Raw data will always be kept unchanged, while processed data and results will be stored separately. Scripts and documentation will be maintained in a GitHub repository to ensure version control and reproducibility.
 
 # Schedule of checkpoints 
-10/4 - Project plan finished 
-15–16/4 - Genome assembly 
-21/4 - Polishing & evaluation 
-24/4 - Genome masking 
-28/4–5/5 - Annotation 
-8/5 - RNA preprocessing 
-11/5 - RNA mapping 
-13/5 - Read counting 
-19/5 - Differential expression 
-22/5 - Wiki finalization 
-26/5 - Presentation 
+- 10/4 - Project plan finished 
+- 15–16/4 - Genome assembly 
+- 21/4 - Polishing & evaluation 
+- 24/4 - Genome masking 
+- 28/4–5/5 - Annotation 
+- 8/5 - RNA preprocessing 
+- 11/5 - RNA mapping 
+- 13/5 - Read counting 
+- 19/5 - Differential expression 
+- 22/5 - Wiki finalization 
+- 26/5 - Presentation 
 
