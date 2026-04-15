@@ -75,73 +75,17 @@ These results indicate that Pilon did not alter the structural organization of t
 ---
 
 # 5. BUSCO
-BUSCO analysis was performed to assess genome completeness based on conserved single-copy orthologs.
+BUSCO analysis was performed to assess genome completeness based on conserved single-copy orthologs (embryophyta_odb10 dataset).
 
 BUSCO results:
 
-- Complete:
-- Single-copy:
-- Duplicated:
-- Fragmented:
-- Missing:
+- Complete: 9.4%
+- Single-copy: 9.0%
+- Duplicated: 0.4%
+- Fragmented: 0.4%
+- Missing: 90.1%
+- Total BUSCO groups searched: 1614
 
-[flst8788@pelle1 busco_chr3]$ cat short_summary.specific.embryophyta_odb10.busco_chr3.txt
-# BUSCO version is: 5.8.2
-# The lineage dataset is: embryophyta_odb10 (Creation date: 2024-01-08, number of genomes: 50, number of BUSCOs: 1614)
-# Summarized benchmarking in BUSCO notation for file /home/flst8788/Genome-Analysis-1MB462/analysis/02_assembly/pilon_chr3/pilon_chr3.fasta
-# BUSCO was run in mode: euk_genome_min
-# Gene predictor used: miniprot
+The low BUSCO completeness is not unexpected, as this dataset represents only chromosome 3 rather than a complete genome. BUSCO is designed to evaluate genome completeness across whole genomes, and therefore a large proportion of conserved genes are absent simply because they are located on other chromosomes.
 
-        ***** Results: *****
-
-        C:9.4%[S:9.0%,D:0.4%],F:0.4%,M:90.1%,n:1614,E:3.9%
-        152     Complete BUSCOs (C)     (of which 6 contain internal stop codons)
-        145     Complete and single-copy BUSCOs (S)
-        7       Complete and duplicated BUSCOs (D)
-        7       Fragmented BUSCOs (F)
-        1455    Missing BUSCOs (M)
-        1614    Total BUSCO groups searched
-
-Assembly Statistics:
-        58      Number of scaffolds
-        58      Number of contigs
-        17023506        Total length
-        0.000%  Percent gaps
-        1 MB    Scaffold N50
-        1 MB    Contigs N50
-
-
-Dependencies and versions:
-        hmmsearch: 3.4
-        bbtools: None
-        miniprot_index: 0.18-r281
-        miniprot_align: 0.18-r281
-        python: sys.version_info(major=3, minor=12, micro=3, releaselevel='final', serial=0)
-        busco: 5.8.2
-[flst8788@pelle1 busco_chr3]$
-
-2026-04-13 22:29:58 INFO:
-
-    -------------------------------------------------------------------------------------------
-    |Results from dataset embryophyta_odb10                                                    |
-    -------------------------------------------------------------------------------------------
-    |C:9.4%[S:9.0%,D:0.4%],F:0.4%,M:90.1%,n:1614,E:3.9%                                        |
-    |152    Complete BUSCOs (C)    (of which 6 contain internal stop codons)                   |
-    |145    Complete and single-copy BUSCOs (S)                                                |
-    |7    Complete and duplicated BUSCOs (D)                                                   |
-    |7    Fragmented BUSCOs (F)                                                                |
-    |1455    Missing BUSCOs (M)                                                                |
-    |1614    Total BUSCO groups searched                                                       |
-    -------------------------------------------------------------------------------------------
-2026-04-13 22:29:58 INFO:       BUSCO analysis done with WARNING(s). Total running time: 743 seconds
-
-***** Summary of warnings: *****
-2026-04-13 22:17:39 WARNING:busco.busco_tools.base      Unable to remove compressed refseq file in dataset download
-2026-04-13 22:29:58 WARNING:busco.busco_tools.hmmer     6 of 152 Complete matches (3.9%) contain internal stop codons in Miniprot gene predictions
-
-2026-04-13 22:29:58 INFO:       Results written in /home/flst8788/Genome-Analysis-1MB462/analysis/02_assembly/busco_chr3/busco_chr3
-2026-04-13 22:29:58 INFO:       For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
-
-2026-04-13 22:29:58 INFO:       Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
-
-These results indicate that the assembly is 
+The presence of a small fraction of complete BUSCOs confirms that the assembly contains biologically meaningful gene content, while the high proportion of missing BUSCOs reflects the partial nature of the dataset rather than poor assembly quality.
