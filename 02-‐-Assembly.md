@@ -55,6 +55,9 @@ While most regions were successfully corrected, some local continuity breaks cou
 
 The polished assembly represents an improved version of the genome with higher base-level accuracy.
 
+Mean frags coverage: 286
+Mean total coverage: 286
+
 ---
 
 # 4. Assembly Quality Evaluation 
@@ -65,6 +68,33 @@ The QUAST analysis showed the following key metrics:
 - Number of contigs:
 - N50:
 - Total assembly length:
+
+[flst8788@pelle1 quast_chr3]$ cat report.txt
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                    assembly   pilon_chr3
+# contigs (>= 0 bp)         58         58
+# contigs (>= 1000 bp)      57         57
+# contigs (>= 5000 bp)      52         52
+# contigs (>= 10000 bp)     49         50
+# contigs (>= 25000 bp)     37         37
+# contigs (>= 50000 bp)     26         26
+Total length (>= 0 bp)      16991439   17023506
+Total length (>= 1000 bp)   16990797   17022864
+Total length (>= 5000 bp)   16975344   17007407
+Total length (>= 10000 bp)  16950416   16992448
+Total length (>= 25000 bp)  16738608   16770309
+Total length (>= 50000 bp)  16371994   16403141
+# contigs                   58         58
+Largest contig              2923718    2929087
+Total length                16991439   17023506
+GC (%)                      41.93      41.76
+N50                         1699407    1702741
+N90                         255394     255851
+auN                         1512263.8  1515186.5
+L50                         4          4
+L90                         15         15
+# N's per 100 kbp           0.00       0.00
 
 Comparison between the draft and polished assembly indicates:
 - (improvement här)
@@ -87,5 +117,64 @@ BUSCO results:
 - Duplicated:
 - Fragmented:
 - Missing:
+
+[flst8788@pelle1 busco_chr3]$ cat short_summary.specific.embryophyta_odb10.busco_chr3.txt
+# BUSCO version is: 5.8.2
+# The lineage dataset is: embryophyta_odb10 (Creation date: 2024-01-08, number of genomes: 50, number of BUSCOs: 1614)
+# Summarized benchmarking in BUSCO notation for file /home/flst8788/Genome-Analysis-1MB462/analysis/02_assembly/pilon_chr3/pilon_chr3.fasta
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+        ***** Results: *****
+
+        C:9.4%[S:9.0%,D:0.4%],F:0.4%,M:90.1%,n:1614,E:3.9%
+        152     Complete BUSCOs (C)     (of which 6 contain internal stop codons)
+        145     Complete and single-copy BUSCOs (S)
+        7       Complete and duplicated BUSCOs (D)
+        7       Fragmented BUSCOs (F)
+        1455    Missing BUSCOs (M)
+        1614    Total BUSCO groups searched
+
+Assembly Statistics:
+        58      Number of scaffolds
+        58      Number of contigs
+        17023506        Total length
+        0.000%  Percent gaps
+        1 MB    Scaffold N50
+        1 MB    Contigs N50
+
+
+Dependencies and versions:
+        hmmsearch: 3.4
+        bbtools: None
+        miniprot_index: 0.18-r281
+        miniprot_align: 0.18-r281
+        python: sys.version_info(major=3, minor=12, micro=3, releaselevel='final', serial=0)
+        busco: 5.8.2
+[flst8788@pelle1 busco_chr3]$
+
+2026-04-13 22:29:58 INFO:
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset embryophyta_odb10                                                    |
+    -------------------------------------------------------------------------------------------
+    |C:9.4%[S:9.0%,D:0.4%],F:0.4%,M:90.1%,n:1614,E:3.9%                                        |
+    |152    Complete BUSCOs (C)    (of which 6 contain internal stop codons)                   |
+    |145    Complete and single-copy BUSCOs (S)                                                |
+    |7    Complete and duplicated BUSCOs (D)                                                   |
+    |7    Fragmented BUSCOs (F)                                                                |
+    |1455    Missing BUSCOs (M)                                                                |
+    |1614    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-04-13 22:29:58 INFO:       BUSCO analysis done with WARNING(s). Total running time: 743 seconds
+
+***** Summary of warnings: *****
+2026-04-13 22:17:39 WARNING:busco.busco_tools.base      Unable to remove compressed refseq file in dataset download
+2026-04-13 22:29:58 WARNING:busco.busco_tools.hmmer     6 of 152 Complete matches (3.9%) contain internal stop codons in Miniprot gene predictions
+
+2026-04-13 22:29:58 INFO:       Results written in /home/flst8788/Genome-Analysis-1MB462/analysis/02_assembly/busco_chr3/busco_chr3
+2026-04-13 22:29:58 INFO:       For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-04-13 22:29:58 INFO:       Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
 
 These results indicate that the assembly is 
