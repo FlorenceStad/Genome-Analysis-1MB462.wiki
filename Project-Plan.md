@@ -22,9 +22,9 @@ The project consists of two main parts: genome analysis and RNA-seq analysis, as
 | Evaluation | QUAST | FASTA | reports | Assembly statistics |
 | Evaluation | BUSCO | FASTA | summary + gene sets | Completeness |
 | Genome masking | RepeatMasker | FASTA | masked FASTA | Mask repeats |
-| Annotation | BRAKER2 | masked FASTA + RNA BAM | GTF/GFF | Gene prediction |
+| Annotation | BRAKER3 | masked FASTA + RNA BAM | GTF/GFF | Gene prediction |
 | Functional annotation | eggNOG-mapper | protein FASTA | annotation tables | Assign gene function |
-| RNA mapping | HISAT2/STAR | RNA FASTQ + genome | BAM | Align transcripts |
+| RNA mapping | HISAT2 | RNA FASTQ + genome | BAM | Align transcripts |
 | Read counting | featureCounts | BAM + GTF | count table | Quantify expression |
 | Differential expression | DESeq2 | count table | DEG tables | Identify DE genes |
 
@@ -35,9 +35,9 @@ The first step is quality control of the sequencing reads using FastQC. This ste
 The genome assembly will then be performed using long-read Nanopore data with the software Flye. This step generates contigs representing the genome sequence. Since long reads may contain errors, the assembly will be polished using Pilon together with the Illumina reads to improve accuracy. The quality of the assembled genome will then be evaluated using tools such as Quast and BUSCO, which provide metrics on completeness and correctness. Prior to structural annotation, repetitive elements in the genome will be identified and masked using RepeatMasker. This step is important to avoid incorrect gene predictions and reduce computational complexity in downstream analyses. 
 
 ## RNA-seq analysis (gene expression under heat stress)
-After obtaining an assembly, genome annotation will be carried out using BRAKER2 on the masked genome, which integrates RNA-seq data to predict gene structures, followed by functional annotation with tools such as eggNOG-mapper. This step allows for the identification of genes and their potential functions.
+After obtaining an assembly, genome annotation will be carried out using BRAKER3 on the masked genome, which integrates RNA-seq data to predict gene structures, followed by functional annotation with tools such as eggNOG-mapper. This step allows for the identification of genes and their potential functions.
 
-The RNA-seq analysis begins with mapping the transcriptome reads to the assembled genome using an aligner such as HISAT2 or STAR. The resulting alignments (BAM files) will then be used to count how many reads map to each gene using featureCounts. Finally, differential expression analysis will be performed using DESeq2 in R to identify genes that are significantly upregulated or downregulated in response to heat stress.
+The RNA-seq analysis begins with mapping the transcriptome reads to the assembled genome using the HISAT2 aligner. The resulting alignments (BAM files) will then be used to count how many reads map to each gene using featureCounts. Finally, differential expression analysis will be performed using DESeq2 in R to identify genes that are significantly upregulated or downregulated in response to heat stress.
 
 The expected outcomes of the project include a partial genome assembly, gene annotation, and the identification of genes that respond to heat stress. While the results may not fully replicate those of the original study, they should provide insights into the biological processes involved in stress adaptation in _Niphotrichum japonicum_.
 
