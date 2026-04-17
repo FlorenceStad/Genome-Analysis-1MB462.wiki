@@ -56,5 +56,9 @@ Despite the low mapping rate, the aligned reads still provide useful splice junc
 # 3. Structural annotation with BRAKER3
 As mentioned, Braker was run directly on high-quality RNA-seq data without additional trimming, as FastQC/MultiQC indicated that preprocessing was not necessary.
 
+---
+
+# 4. Functional Annotation of Predicted Proteins
+
 
 
