@@ -31,25 +31,18 @@ HISAT2 was used to generate splice-aware alignments, and resulting alignments we
 
 Mapping statistics (HISAT2 alignment)
 
-Sample	Overall alignment rate
-Control_1	9.39%
-Control_2	8.45%
-Control_3	8.54%
-Heat-treated_1	8.85%
-Heat-treated_2	8.71%
-Heat-treated_3	9.40%
-Interpretation
+| Sample | Overall alignment rate | 
+| :--- | :--- | 
+| Control_1 | 9.39% |
+| Control_2 | 8.45% | 
+| Control_3 | 8.54% | 
+| Heat-treated_1 | 8.85% | 
+| Heat-treated_2 | 8.71% | 
+| Heat-treated_3 | 9,40% | 
 
-The overall alignment rates (~8–9%) are relatively low, which may indicate one or more of the following:
+The overall alignment rates (~8–9%) are relatively low, which may indicate that the RNA-seq data represents a broader transcriptome than what is captured within Chromosome 3 alone, or that many reads originate from genomic regions not present or not well assembled in this chromosome.
 
-RNA-seq reads originate from a broader transcriptome not fully represented in Chromosome 3 alone
-Incomplete or fragmented genome representation for expressed genes
-Strict mapping parameters or high genomic divergence
-A large fraction of reads originating from regions outside this chromosome
-
-Despite the low mapping rate, the aligned reads still provide sufficient splice junction evidence for BRAKER3, which integrates both RNA-seq and protein homology information for improved gene prediction robustness.
-
-
+Despite the low mapping rate, the aligned reads still provide useful splice junction evidence for BRAKER3 gene prediction when combined with protein homology information.
 
 ---
 
