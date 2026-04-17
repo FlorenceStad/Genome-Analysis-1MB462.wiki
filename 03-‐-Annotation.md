@@ -25,7 +25,14 @@ Despite this limitation, soft-masking successfully removed low-complexity and si
 # 2. RNA-seq Processing and Mapping
 To provide transcriptional evidence for gene prediction, RNA-seq reads from both control and heat-treated samples were mapped to the repeat-masked genome using HISAT2. Only preprocessed paired-end reads were used.
 
-Initial quality control of RNA-seq data was performed using FastQC and summarized with MultiQC. Since all samples showed high quality (no severe adapter contamination or quality issues), no additional trimming steps were required and the reads were directly used for alignment.
+Initial quality control of RNA-seq data was performed using FastQC and summarized with MultiQC as seen in Figure 1. Since all samples showed high quality with no severe adapter contamination or quality issues, no additional trimming steps were required and the reads were directly used for alignment.
+
+|MultiQC|
+|------|
+|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/84c76c84-9f31-412d-9156-c5816a4a9403" /> |
+
+Figure 1. MultiQC summary of raw sequencing quality control for the RNA-seq data. 
+
 
 HISAT2 was used to generate splice-aware alignments, and resulting alignments were sorted and indexed using SAMtools. These BAM files were later used as input evidence (“hints”) for the BRAKER3 pipeline.
 
