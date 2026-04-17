@@ -15,4 +15,10 @@ The low proportion of masked sequence suggests that most repeats in this chromos
 
 gjorde RNA FastQC/MultiQC men resultaten var bra så gick direkt på mapping!
 
+---
+
+# 3. Structural annotation with BRAKER3
+As mentioned, Braker was run directly on high-quality RNA-seq data without additional trimming, as FastQC/MultiQC indicated that preprocessing was not necessary.
+
+
 
