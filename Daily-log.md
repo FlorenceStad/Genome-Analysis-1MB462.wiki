@@ -74,4 +74,13 @@ Mostly worked on discussing and summarizing the annotation steps and results.
 **April 15th**
 Project plan was updated based on received feedback.
 
-Then, the genome annotation step was initiated. RepeatMasker was run on the chromosome 3 assembly to identify repetitive regions. The BRAKER2 pipeline was also started for gene prediction and is currently running as part of the annotation workflow.
+Then, the genome annotation step was initiated. RepeatMasker was run on the chromosome 3 assembly to identify repetitive regions. The BRAKER3 pipeline was also started for gene prediction and is currently running as part of the annotation workflow.
+
+---
+
+**April 16th**
+An individual meeting with the TA was held, and the workflow up to this point was approved.
+
+RNA-seq data processing for BRAKER input was completed, including alignment of reads to the masked genome using HISAT2 and generation of sorted BAM files. FastQC and MultiQC were performed earlier and indicated high read quality, so no trimming was required before mapping.
+
+BRAKER3 was configured and started using both RNA-seq data and a homologous protein dataset from Ceratodon purpureus. The BRAKER pipeline is currently running in ETP mode, integrating transcriptomic and protein evidence for gene prediction.
