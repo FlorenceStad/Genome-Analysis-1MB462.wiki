@@ -64,6 +64,18 @@ Using only RNA-seq is expected to improve annotation quality compared to RNA-onl
 ---
 
 # 4. Functional Annotation of Predicted Proteins
+Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted protein sequences based on precomputed orthologous groups from the eggNOG database. This step complements structural annotation by providing biological interpretation of predicted genes.
 
+Protein sequences predicted by BRAKER3 were analyzed using eggNOG-mapper in protein mode. The analysis was performed using a sensitive HMM-based search strategy to improve detection of distant homologs. Functional annotation included Gene Ontology (GO) terms, KEGG pathway mapping, and protein domain identification (Pfam).
 
+Because Niphotrichum japonicum is a non-model organism, many predicted genes lack direct functional annotation. eggNOG-mapper enables transfer of functional information from evolutionarily related proteins, allowing biological interpretation of gene models.
+
+The analysis produced functional annotation tables including:
+GO terms (biological process, molecular function, cellular component)
+KEGG pathway assignments
+Protein domain annotations (Pfam)
+Orthologous group classifications
+Interpretation
+
+This functional annotation enables downstream biological interpretation of gene predictions, particularly in relation to stress response mechanisms. Combined with differential expression analysis, it allows identification of candidate genes involved in heat stress adaptation.
 
