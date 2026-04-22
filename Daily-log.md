@@ -84,3 +84,17 @@ An individual meeting with the TA was held, and the workflow up to this point wa
 RNA-seq data processing for BRAKER input was completed, including alignment of reads to the masked genome using HISAT2 and generation of sorted BAM files. FastQC and MultiQC were performed earlier and indicated high read quality, so no trimming was required before mapping.
 
 BRAKER3 was configured and started using both RNA-seq data and a homologous protein dataset from Ceratodon purpureus. The BRAKER pipeline is currently running in ETP mode, integrating transcriptomic and protein evidence for gene prediction.
+
+---
+
+**April 21th**
+A significant amount of time was spent troubleshooting and finalizing the BRAKER3 pipeline, including resolving issues related to gene prediction output and annotation formatting. I changed from doing a ETP analysis to a ET analysis for example and it is running through the night now. 
+
+---
+
+**April 22nd**
+The braker3 finally gave good results. So now I'm continuing forward. However, a number of issues were encountered while setting up and running the eggNOG-mapper pipeline for functional annotation, including problems related to missing database paths and incorrect parameter settings. After several attempts and troubleshooting of module usage and command-line arguments, the decision was made to temporarily pause the eggNOG analysis in order to prioritise downstream RNA-seq processing.
+
+So I've now instead started the featureCounts analysis for RNA-seq quantification, using the BRAKER3-generated GTF file and HISAT2-aligned BAM files. This marks the transition into gene expression analysis.
+
+In parallel, I continued working on the project wiki, updating documentation and structuring the annotation workflow for clarity and reproducibility.
