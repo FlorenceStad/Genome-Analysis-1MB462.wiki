@@ -54,7 +54,12 @@ Despite the low mapping rate, the aligned reads still provide useful splice junc
 ---
 
 # 3. Structural annotation with BRAKER3
-As mentioned, Braker was run directly on high-quality RNA-seq data without additional trimming, as FastQC/MultiQC indicated that preprocessing was not necessary.
+Structural annotation was performed using BRAKER3 within a Singularity container. BRAKER integrates GeneMark-ETP and AUGUSTUS to predict gene structures using only RNA-seq alignments. Running with homologous protein evidence was tested as well, but due to.. the Augustus could not optimize. Therefore, in the resulting analysis used for downstream analysis, only RNA-seq BAM files were provided as input. This enabled BRAKER to run in ET mode, combining transcript evidence and protein homology to improve gene prediction accuracy.
+
+The pipeline was executed on the soft-masked genome using a custom species identifier to store AUGUSTUS training parameters. BRAKER automatically trained gene prediction models and generated genome-wide gene annotations.
+
+Using only RNA-seq is expected to improve annotation quality compared to RNA-only approaches, especially in complex or fragmented genomic regions. The use of a related species protein dataset helps support gene predictions in regions with low transcript coverage.
+
 
 ---
 
