@@ -110,6 +110,11 @@ Then most of my time was spent on writing on my project wiki, as well as pushing
 
 ---
 # Encountered Issues:
+Throughout the project, multiple technical and methodological challenges were encountered. These issues affected several stages of the workflow, from preprocessing to differential expression analysis. Below is a summary of the main problems and how they were resolved. Also some potential impacts on the results. Many of the encountered issues were related to: 
+
+* File formatting inconsistencies. 
+* Software configuration challenges
+* Limitations of working with partial genome data
 
 **1. SLURM job failures due to insufficient resources**
 During the preprocessing stage, several jobs (FastQC and Trimmomatic) failed prematurely due to insufficient time allocations in SLURM. This issue was resolved by increasing wall-time limits and rerunning the jobs successfully. This highlighted the importance of estimating computational requirements correctly, especially for large sequencing datasets.
@@ -123,3 +128,18 @@ The impact of this is that we receive a reduced statistical power in differentia
 Initial attempts to run BRAKER3 using protein evidence (ETP mode) failed due to issues with AUGUSTUS optimization. As a workaround, BRAKER was run using the --skipOptimize option, which resulted in an unrealistically high number of predicted genes (~42,000), indicating severe overprediction.
 
 This issue was resolved by switching to RNA-seq-only mode (ET), allowing BRAKER to perform proper training based on transcript evidence. The resulting gene set (~3,155 genes) was significantly smaller and more biologically plausible. A possible issue is that the final annotation is more conservative but likely incomplete.
+
+**4. Low annotation completeness**
+BUSCO analysis revealed that only ~9.5% of conserved plant genes were recovered. This is unusually low and indicates that the annotation is incomplete. Several factors likely contributed, for example the low RNA-seq mapping rate, the use of a single chromosome rather than a full genome. Also might have contributed is the lack of high-quality protein homology data and limited training data for BRAKER. 
+
+The impact is that many genes are likely missing from the annotation and that the following functional analyses must be interpreted with this in mind.
+
+**5. ALOT of formatting issues**
+The featureCounts output contained full file paths as column names instead of simple sample identifiers. This caused mismatches with the metadata table in R during DESeq2 analysis. I also had issues with sample name mismatch in DESeq2. Even after initial fixes, sample names between countData and coldata did not match. This was due to inconsistent formatting (long file paths vs short sample names), as well as incorrect string processing attempts that removed too much information (e.g. reducing names to only “1”, “2”, “3”).
+
+These issues highlights the required the careful debugging needed, and the importance of verifying exact string formats before transformation.
+
+**6. eggNOG-mapper configuration issues**
+During functional annotation, multiple issues were encountered with eggNOG-mapper, including: Missing database paths. Incorrect parameter settings. Module/environment conflicts
+
+
