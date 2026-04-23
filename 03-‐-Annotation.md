@@ -52,11 +52,11 @@ The analysis was performed using the embryophyta_odb10 dataset,  which contains 
 
 The results were:
 
-Complete BUSCOs (C): 9,5%
-Single-copy (S): 6,9%
-Duplicated (D): 2,7%
-Fragmented BUSCOs (F): 0,6%
-Missing BUSCOs (M): 89,9%
+* Complete BUSCOs (C): 9.5%
+* Single-copy (S): 6.9%
+* Duplicated (D): 2.7%
+* Fragmented BUSCOs (F): 0.6%
+* Missing BUSCOs (M): 89.9%
 
 The very low completeness indicates that the current BRAKER3 annotation likely underperforms in terms of recovering conserved gene content expected in plant genomes.
 
