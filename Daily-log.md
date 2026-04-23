@@ -98,3 +98,12 @@ The braker3 finally gave good results. So now I'm continuing forward. However, a
 So I've now instead started the featureCounts analysis for RNA-seq quantification, using the BRAKER3-generated GTF file and HISAT2-aligned BAM files. This marks the transition into gene expression analysis.
 
 In parallel, I continued working on the project wiki, updating documentation and structuring the annotation workflow for clarity and reproducibility.
+
+---
+
+**April 23rd**
+RNA-seq differential expression analysis was completed. The featureCounts output was processed in R, and several issues related to mismatched sample names between count data and metadata were identified and resolved. After correcting these issues, differential expression analysis was successfully performed using DESeq2.
+
+Quality control and visualization of the results were carried out, including: Principal Component Analysis (PCA) to assess sample clustering, MA plot to visualize global expression changes, Volcano plot to highlight significantly differentially expressed genes.
+
+Then most of my time was spent on writing on my project wiki, as well as pushing up interesting results to the git.
