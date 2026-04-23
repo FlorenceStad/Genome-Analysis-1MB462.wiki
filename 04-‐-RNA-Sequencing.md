@@ -1,7 +1,10 @@
 FastQC också? eller? 
 lite confusing med struktur nu.
+
+
 ---
-RNA-seq read alignment (HISAT2)
+
+#1. RNA-seq read alignment (HISAT2)
 
 RNA-seq reads were aligned to the chromosome 3 reference assembly using HISAT2. This aligner was chosen due to its efficiency and suitability for spliced alignment in eukaryotic genomes, while also being lightweight in terms of computational resources.
 
