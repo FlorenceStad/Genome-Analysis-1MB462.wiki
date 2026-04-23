@@ -23,6 +23,14 @@ Despite this limitation, soft-masking successfully removed low-complexity and si
 ---
 
 # 2. RNA-seq Processing and Mapping
+RNA-seq reads were processed and aligned as described in the 
+[RNA-seq workflow](../04-%E2%80%90-RNA-Sequencing).
+
+Briefly, paired-end reads were mapped to the repeat-masked genome using HISAT2, 
+and sorted/indexed BAM files were generated with SAMtools. These alignments 
+were used as input (“hints”) for BRAKER3.
+
+
 To provide transcriptional evidence for gene prediction, RNA-seq reads from both control and heat-treated samples were mapped to the repeat-masked genome using HISAT2. Only preprocessed paired-end reads were used.
 
 Initial quality control of RNA-seq data was performed using FastQC and summarized with MultiQC as seen in Figure 1. Since all samples showed high quality with no severe adapter contamination or quality issues, no additional trimming steps were required and the reads were directly used for alignment.
