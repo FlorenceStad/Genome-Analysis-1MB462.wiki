@@ -1,9 +1,7 @@
-FastQC också? eller? 
-lite confusing med struktur nu.
-
+The f
 
 ---
-# 2. RNA-seq Processing and Mapping
+# 1. RNA-seq Processing and Mapping
 To provide transcriptional evidence for gene prediction, RNA-seq reads from both control and heat-treated samples were mapped to the repeat-masked genome using HISAT2. Only preprocessed paired-end reads were used.
 
 Initial quality control of RNA-seq data was performed using FastQC and summarized with MultiQC as seen in Figure 1. Since all samples showed high quality with no severe adapter contamination or quality issues, no additional trimming steps were required and the reads were directly used for alignment.
