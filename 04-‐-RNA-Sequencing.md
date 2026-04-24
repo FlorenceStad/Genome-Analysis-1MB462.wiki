@@ -30,15 +30,16 @@ Mapping statistics (HISAT2 alignment)
 
 The overall alignment rate (~8–9%) is very low. This is expected when mapping whole-transcriptome RNA-seq data to a single chromosome rather than a complete genome. Many reads therefore originate from regions not present in the reference assembly.
 
-However, the low mapping rate also represents a limitation, as it reduces the amount of usable data for both gene prediction and downstream expression analysis. This likely affects sensitivity in detecting expressed genes and contributes to incomplete annotation and reduced statistical power in differential expression analysis.
+However, the low mapping rate also represents a limitation, as it reduces the amount of usable data for both gene prediction and downstream expression analysis. Since only a small fraction of reads map to Chromosome 3, the number of reads contributing to gene-level counts is reduced. This likely affects sensitivity in detecting expressed genes and contributes to incomplete annotation and reduced statistical power in differential expression analysis.
 
-The resulting BAM files were used both for BRAKER3 gene prediction and for downstream read counting.
+The resulting BAM files were however used both for BRAKER3 gene prediction and for downstream read counting.
 
 ---
 
 # 2. Gene expression quantification
 Gene-level read counts were obtained using featureCounts, based on the BRAKER3-generated GTF annotation. Only reads overlapping annotated gene features were counted, and the output consisted of a count matrix where rows represent genes and columns represent samples.
 
+A relatively low proportion of reads were successfully assigned to annotated genes, which is consistent with the low overall alignment rate and the limited genomic scope (Chromosome 3 only). Reads that did not overlap annotated features were excluded, further reducing the usable dataset for downstream analysis.
 
 ---
 
@@ -50,7 +51,9 @@ The analysis identified:
 - 380 genes significantly downregulated
 - Total significant DEGs (padj < 0.1): ~755 genes
 
-These results indicate a clear transcriptional response to heat stress.
+The relatively balanced number of upregulated and downregulated genes suggests a coordinated transcriptional response to heat stress, involving both activation and repression of gene sets.
+
+However, due to the limited genomic scope and reduced read counts, these results should be interpreted cautiously, as some differentially expressed genes may not have been detected.
 
 ---
 
