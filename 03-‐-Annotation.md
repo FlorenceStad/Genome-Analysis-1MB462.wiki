@@ -39,7 +39,7 @@ Structural annotation was performed using BRAKER3 within a Singularity container
 
 In this configuration, BRAKER was run using the soft-masked genome and RNA-seq BAM files as input. The pipeline automatically trained gene prediction models and generated genome-wide gene annotations.
 
-The RNA-only approach resulted in a more conservative gene set (~3,155 genes), which is substantially lower and more biologically plausible than the previous run (~42,000 genes), which likely represented overprediction due to failed model optimization.
+The final BRAKER3 annotation resulted in 3,155 predicted genes and 3,833 protein sequences. The slightly higher number of proteins reflects the presence of alternative transcripts. Compared to earlier runs (~42,000 predicted genes), this result is more biologically plausible and indicates successful model training using RNA-seq evidence only (ET mode). The relatively low gene count is expected since the analysis was limited to a single chromosome and further constrained by low RNA-seq mapping rates (~8–9%), which likely reduced transcript support for gene prediction.
 
 However, the reliance on RNA-seq data alone, combined with the low mapping rate, likely reduced sensitivity and caused many genes to be missed.
 
