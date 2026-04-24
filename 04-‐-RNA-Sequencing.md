@@ -58,10 +58,14 @@ However, due to the limited genomic scope and reduced read counts, these results
 ---
 
 # 4. Quality control and visualization of expression data
-To assess the quality and structure of the RNA-seq data, several standard DESeq2 visualizations were generated.
+To assess the quality and structure of the RNA-seq data, several standard DESeq2 visualizations were generated. 
 
 PCA plot
+Principal Component Analysis showed separation between control and heat-treated samples, indicating that the experimental condition is a major source of variation in the dataset.
 
 MA plot
+The MA plot shows the relationship between mean expression and log2 fold change, confirming the presence of differentially expressed genes across a range of expression levels.
 
 Volcano Plot
+The volcano plot highlights significantly differentially expressed genes based on adjusted p-values and fold change, allowing visual identification of strongly regulated genes.
+
