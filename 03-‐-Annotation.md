@@ -71,41 +71,35 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 
 ---
 
-# 5. Functional Annotation of Predicted Proteins - (2109 annoterade protein! - få in nånstans) (eggNOG)
-Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization. The annotation assigned functional information to approximately 55% of the predicted protein-coding genes, while the remaining genes lacked annotation, likely due to the non-model nature of the organism and limited representation in reference databases.
+# 5. Functional Annotation of Predicted Proteins
+Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization.
 
-Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications. 
+Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs.
 
-""" Mina go termener? 
-GO:0008150 (biological process)
-GO:0003674 (molecular function)
-GO:0005575 (cellular component)
-Gene Ontology (GO) annotation showed that the predicted genes are associated with a broad range of biological processes, molecular functions, and cellular components. The predominance of general GO categories reflects the inclusion of high-level functional classifications.
+A total of 3833 protein-coding genes were predicted, of which 2109 (~55%) were successfully assigned functional annotation using eggNOG-mapper. The remaining genes lacked annotation, likely due to the non-model nature of the organism and limited representation in reference databases.
 
-det här är top-level GO terms
-Det här är inte specifika funktioner, bara breda kategorier.
-Tolkning: generna täcker breda biologiska funktioner (som väntat)
+The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
 
-"""
+Note that a substantial fraction of predicted genes remained unannotated, reflecting limitations in current databases and the evolutionary distance to well-characterized organisms. In addition, the absence of detailed quantitative summaries (e.g. distribution of functional categories) limits deeper functional interpretation.
 
-""" kegg: / enzymklasser (kolumn 11)
+Overall, functional annotation provides important biological context for the predicted gene models and supports the presence of stress-related pathways. Despite incomplete annotation, the results are consistent with a coordinated transcriptional response to heat stress and form a basis for further analyses, such as enrichment studies.
 
-Du fick mest:
-“-” (1664) → ingen KEGG annotation
-några enzymklasser (t.ex. 2.7.11.1)
-betyder: relativt få gener kunde kopplas till specifika pathways
-Tolkning: normalt för icke-modellorganism
-KEGG är mer restriktivt än GO
+## Gene Ontology (GO) annotation
+Gene Ontology (GO) analysis showed that the annotated genes are associated with a broad range of biological processes, molecular functions, and cellular components. The most common terms identified included high-level GO categories such as:
 
-Only a subset of genes could be assigned to specific enzymatic functions or pathways, indicating limited pathway-level annotation. This is expected for non-model organisms where many genes lack well-characterized homologs.
-"""
+* GO:0008150 (biological process)
+* GO:0003674 (molecular function)
+* GO:0005575 (cellular component)
 
-Functional annotation revealed genes involved in transcriptional regulation, signal transduction, and stress-related processes, including transcription factors, protein kinases, and peroxidases. These functional categories are consistent with expected cellular responses to environmental stress such as heat treatment.
+These represent top-level classifications rather than specific functional assignments, indicating that the predicted genes span a wide range of general biological functions, as expected.
 
-Functional information could be assigned to a subset of the predicted protein-coding genes, while a substantial fraction remained unannotated. This is expected given the limited representation of non-model organisms in reference databases and the evolutionary distance to well-characterized species.
+## KEGG pathway and enzyme annotation
+Only a subset of genes could be assigned to specific enzymatic functions or KEGG pathways. The majority of proteins /1664) lacked KEGG annotation, while a smaller number were associated with enzyme classes (e.g. kinase-related activities, 2.3.11.1).
 
-The annotated genes were associated with a broad range of biological functions, including metabolism, cellular processes, and information storage. Notably, functions related to stress response and protein folding were identified, which is consistent with the transcriptional changes observed under heat stress conditions. Several differentially expressed genes were associated with these functional categories, further supporting the biological relevance of the RNA-seq results.
+This limited pathway-level annotation is expected for non-model organisms, as KEGG assignments require well-characterized homologs and are generally more restrictive than GO annotations
 
-However, the absence of quantitative summary statistics (e.g. proportion of annotated genes) limits the ability to fully assess annotation completeness and should be included to strengthen the analysis.
+## Functional categories and biological relevance
+Functional annotation revealed genes involved in transcriptional regulation, signal transduction, and stress-related processes, including transcription factors, protein kinases, and peroxidases. These categories are consistent with known cellular responses to environmental stress.
 
-Overall, the functional annotation provides a foundation for biological interpretation of predicted gene models and enables integration with differential expression results in downstream analyses.
+The presence of these functions supports the RNA-seq results, where a subset of genes showed strong differential expression under heat stress conditions. In particular, genes related to regulation and stress response are likely contributors to the observed transcriptional changes.
+
