@@ -75,23 +75,18 @@ Figure 2. PCA plot of variance-stabilized RNA-seq expression data showing separa
 
 Overall, the PCA indicates that the dataset is strongly structured by treatment condition, with a clear global effect of heat stress on gene expression, while secondary sources of variation are also present and should be considered when interpreting downstream results.
 
-## MA plot
-The MA plot shows the relationship between mean expression and log2 fold change, confirming the presence of differentially expressed genes across a range of expression levels.
+## MA anc Volcano plot
+The MA plot shows the relationship between mean expression and log2 fold change, confirming the presence of differentially expressed genes across a range of expression levels. The volcano plot highlights significantly differentially expressed genes based on adjusted p-values and fold change, allowing visual identification of strongly regulated genes.
 
-|MA plot|
-|------|
-|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/4d1ab6d3-48fb-4dac-bc44-7652ea425590" /> |
+|MA plot|Volcano Plot|
+|------|------|
+|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/4d1ab6d3-48fb-4dac-bc44-7652ea425590" /> |<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/12944141-b101-4e80-a94e-8553deb01e38" /> |
+|3a|3b|
 
-Figure 3. MA plot of ...
+Figure 3a. MA plot of ... Figure 3b
 
-## Volcano Plot
-The volcano plot highlights significantly differentially expressed genes based on adjusted p-values and fold change, allowing visual identification of strongly regulated genes.
 
-|Volcano plot|
-|------|
-|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/12944141-b101-4e80-a94e-8553deb01e38" /> |
 
-Figure 4. Volcano plot of ...
 
 
 
