@@ -1,25 +1,19 @@
-# Short summary of interpretation
-Overall, the RNA-seq analysis reveals a clear transcriptional response to heat stress in the studied samples, with distinct separation between conditions and a substantial number of differentially expressed genes.
+Overall, the RNA-seq analysis reveals a clear transcriptional response to heat stress, with strong separation between control and heat-treated samples and a substantial number of differentially expressed genes. This indicates that heat stress induces a broad but structured reprogramming of gene expression in Chromosome 3.
 
-The observed transcriptional changes are consistent with a canonical heat stress response in eukaryotes, where cells activate protective mechanisms while simultaneously downregulating non-essential processes to conserve energy.
+The observed transcriptional changes are consistent with a canonical heat stress response in eukaryotes, where cells activate protective mechanisms while downregulating non-essential processes to conserve energy.
 
-Genes strongly upregulated under heat stress are likely involved in:
-* protein folding and chaperone activity
-* stress response pathways
-* maintenance of cellular homeostasis
+Genes upregulated under heat stress are likely involved in protein folding, stress-response pathways, and maintenance of cellular homeostasis. In contrast, downregulated genes are associated with growth, general metabolism, and other energy-demanding processes that are less essential under stress conditions.
 
-Conversely, downregulated genes may be associated with:
-* growth and developmental processes
-* metabolic pathways not essential under stress conditions
-* general transcriptional or translational activity
+The relatively balanced number of up- and downregulated genes suggests that the response is not purely activating or repressing, but instead reflects a coordinated regulatory shift across multiple functional systems.
 
-The relatively balanced number of up- and downregulated genes suggests a coordinated reprogramming of cellular activity rather than a simple activation or repression response.
+Functional annotation of differentially expressed genes further supports this interpretation. DEGs are enriched in regulatory and stress-related categories, including transcription factors, protein kinases, and peroxidases. These functions are central to cellular signaling, transcriptional control, and oxidative stress defense, all of which are known components of heat stress responses.
 
-Functional annotation further supports this interpretation by identifying genes associated with transcriptional regulation, signal transduction, and oxidative stress response, including transcription factors, protein kinases, and peroxidases. These functional categories are consistent with known cellular responses to heat stress, where signaling pathways and regulatory proteins coordinate protective mechanisms.
+In addition, genes involved in intracellular transport and cytoskeletal organization (e.g. kinesins), as well as protein interaction scaffolding (e.g. WD40-repeat proteins), suggest broader cellular restructuring during stress adaptation. The presence of light-harvesting complex proteins indicates adjustments in photosynthesis-related processes, which is consistent with reduced metabolic activity under stress conditions.
 
-The presence of these annotated functions among the predicted and differentially expressed genes strengthens the biological relevance of the observed transcriptional patterns and indicates that the response is not random, but reflects activation of specific stress-response pathways.
+Interestingly, a subset of DEGs is associated with RNA-mediated transposition, which may indicate activation of mobile genetic elements or stress-induced genomic plasticity.
 
-### Table 1. Functional annotation summary of differentially expressed genes (DEGs)
+
+A summary table (1) of major functional categories among differentially expressed genes shows a strong enrichment of regulatory, signaling, and stress-response functions:
 
 | Functional category | Count (DEGs) | Biological interpretation |
 |--------------------|--------------|---------------------------|
@@ -32,17 +26,17 @@ The presence of these annotated functions among the predicted and differentially
 | Light-harvesting complex proteins | 8 | Photosynthesis-related adjustment to stress |
 | Transposon-related (RNA-mediated) | 6 | Potential mobile element activity / genome plasticity |
 
-A summary of functional categories among DEGs is provided in Table 1, highlighting the predominance of regulatory, signaling, and stress-related proteins.
+Together, these results indicate that the transcriptional response to heat stress is biologically coherent and involves coordinated regulation of multiple cellular processes. The agreement between differential expression patterns and functional annotation strengthens the interpretation that observed changes reflect true biological stress adaptation rather than random variation.
+
+The consistency across PCA separation, differential expression statistics, and functional enrichment supports the conclusion that heat stress triggers a robust and structured transcriptional response.
 
 ---
 
 # Limitations
-Several limitations should be considered when interpreting the results:
+Several limitations should be considered. The analysis is restricted to Chromosome 3, which represents only a fraction of the full genome, and therefore does not capture genome-wide transcriptional responses.
 
-* The analysis is restricted to Chromosome 3, representing only a fraction of the full genome. This reduces the total number of detectable genes and may bias pathway-level interpretation.
-* RNA-seq mapping rates are relatively low (~8–9%), likely due to incomplete genome representation, which reduces sensitivity and may lead to underestimation of gene expression levels.
-* Functional annotation is incomplete due to the non-model nature of the organism, meaning that some biologically relevant genes may lack annotation or be misclassified.
+In addition, RNA-seq mapping rates are relatively low (~8–9%), which reduces sensitivity and may lead to underestimation of gene expression levels and missing DEGs.
 
-Despite these limitations, the results provide a robust indication of a heat stress response at the transcriptional level and demonstrate consistency across multiple analytical approaches (PCA, MA, volcano plots, and differential expression statistics).
+Functional annotation is also limited by the non-model nature of the organism, resulting in a substantial fraction of unannotated genes and reduced resolution in pathway-level interpretation.
 
-
+Despite these limitations, the combined results from differential expression, functional annotation, and visualization methods consistently support a biologically meaningful heat stress response.
