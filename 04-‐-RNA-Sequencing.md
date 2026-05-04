@@ -51,9 +51,9 @@ The analysis identified:
 - 380 genes significantly downregulated
 - Total significant DEGs (padj < 0.1): ~755 genes
 
-The relatively balanced number of upregulated and downregulated genes suggests a coordinated transcriptional response to heat stress, involving both activation and repression of gene sets.
+The relatively balanced distribution between upregulated and downregulated genes indicates that the transcriptional response to heat stress is not unidirectional, but instead reflects a coordinated regulatory shift involving both activation and repression of distinct gene sets. This pattern suggests that heat stress triggers a complex biological response, likely involving activation of stress-response pathways alongside downregulation of other cellular processes.
 
-However, due to the limited genomic scope and reduced read counts, these results should be interpreted cautiously, as some differentially expressed genes may not have been detected.
+However, due to the limited genomic scope and reduced read counts, these results should be interpreted with caution, as some differentially expressed genes may not have been detected.
 
 ---
 
