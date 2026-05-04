@@ -6,12 +6,12 @@ Genes upregulated under heat stress are likely involved in protein folding, stre
 
 The relatively balanced number of up- and downregulated genes suggests that the response is not purely activating or repressing, but instead reflects a coordinated regulatory shift across multiple functional systems.
 
-Functional annotation of differentially expressed genes further supports this interpretation. DEGs are enriched in regulatory and stress-related categories, including transcription factors, protein kinases, and peroxidases. These functions are central to cellular signaling, transcriptional control, and oxidative stress defense, all of which are known components of heat stress responses.
+# Functional interpretation of annotated genes
+Functional annotation of differentially expressed genes supports a coordinated transcriptional response to heat stress. DEGs are enriched in regulatory and stress-related functions, including transcription factors, protein kinases, and peroxidases, which are central to gene regulation, signaling pathways, and oxidative stress defense.
 
-In addition, genes involved in intracellular transport and cytoskeletal organization (e.g. kinesins), as well as protein interaction scaffolding (e.g. WD40-repeat proteins), suggest broader cellular restructuring during stress adaptation. The presence of light-harvesting complex proteins indicates adjustments in photosynthesis-related processes, which is consistent with reduced metabolic activity under stress conditions.
+In addition, genes involved in intracellular transport and cytoskeletal organization (e.g. kinesins), as well as protein interaction scaffolding (e.g. WD40-repeat proteins), suggest broader cellular restructuring during stress adaptation. The presence of light-harvesting complex proteins indicates adjustments in photosynthesis-related processes, consistent with reduced metabolic activity under heat stress.
 
-Interestingly, a subset of DEGs is associated with RNA-mediated transposition, which may indicate activation of mobile genetic elements or stress-induced genomic plasticity.
-
+A subset of DEGs is associated with RNA-mediated transposition, which may indicate activation of mobile genetic elements or stress-induced genomic plasticity.
 
 A summary table (1) of major functional categories among differentially expressed genes shows a strong enrichment of regulatory, signaling, and stress-response functions:
 
@@ -26,9 +26,10 @@ A summary table (1) of major functional categories among differentially expresse
 | Light-harvesting complex proteins | 8 | Photosynthesis-related adjustment to stress |
 | Transposon-related (RNA-mediated) | 6 | Potential mobile element activity / genome plasticity |
 
-Together, these results indicate that the transcriptional response to heat stress is biologically coherent and involves coordinated regulation of multiple cellular processes. The agreement between differential expression patterns and functional annotation strengthens the interpretation that observed changes reflect true biological stress adaptation rather than random variation.
+Together, this distribution indicates that heat stress triggers a coordinated response involving both protective and regulatory systems rather than isolated gene activity.
 
-The consistency across PCA separation, differential expression statistics, and functional enrichment supports the conclusion that heat stress triggers a robust and structured transcriptional response.
+The consistency between differential expression patterns, functional annotation, and PCA-based sample separation supports the conclusion that heat stress induces a strong and biologically coherent transcriptional reprogramming.
+
 
 ---
 
