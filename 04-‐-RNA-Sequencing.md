@@ -77,12 +77,13 @@ One control sample showed deviation along PC2, suggesting potential technical va
 |------|
 |<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/2dffb316-5485-445f-ad07-bc21b3bce66a" /> |
 
-Figure 2. PCA plot of variance-stabilized RNA-seq expression data showing separation of control and heat-treated samples along PC1.
-
-Overall, the PCA indicates that the dataset is strongly structured by treatment condition, with a clear global effect of heat stress on gene expression, while secondary sources of variation are also present and should be considered when interpreting downstream results.
+Figure 1. PCA plot of variance-stabilized RNA-seq expression data showing separation of control and heat-treated samples along PC1.
 
 ## MA anc Volcano plot
-The MA plot shows the relationship between mean expression and log2 fold change, confirming the presence and distribution of differentially expressed genes across a range of expression levels. The volcano plot highlights significantly differentially expressed genes based on adjusted p-values and fold change, enabling visual identification of the most strongly regulated genes.
+MA and volcano plots confirmed the structure of differential expression:
+- most genes show stable expression between conditions
+- a subset shows strong positive or negative fold changes
+- significant DEGs form clear up- and down-regulated groups
 
 |MA plot|Volcano Plot|
 |------|------|
@@ -91,14 +92,6 @@ The MA plot shows the relationship between mean expression and log2 fold change,
 
 Figure 3a. MA plot of variance-stabilized expression data showing log2 fold change versus mean expression.
 Figure 3b. Volcano plot showing statistical significance (−log10 adjusted p-value) versus log2 fold change.
-
-Visualization using MA and volcano plots further clarified the structure of differential expression as the MA plot shows that the majority of genes cluster around a log2 fold change of zero, indicating stable expression between control and heat-treated samples. These genes are predominantly non-significant and form a dense central band, representing the baseline transcriptional state. In contrast, a subset of genes deviates strongly from this centre, showing substantial positive or negative log2 fold changes and representing differentially expressed genes driving the response to heat stress.
-
-At lower expression levels, a wider spread of log2 fold changes is observed, reflecting increased variability and reduced statistical reliability for low-count genes. In contrast, highly expressed genes display less variability and more consistent fold change estimates. Additionally, a small number of genes exhibit extreme fold changes that fall outside the plotted range and are represented as triangles, indicating particularly strong transcriptional responses.
-
-The volcano plot reinforces these observations. Most genes form a dense cluster of non-significant points near the origin, indicating that the majority of the transcriptome is not affected by heat stress. Significantly differentially expressed genes form two distinct “arms” extending outward and upward, corresponding to upregulated and downregulated genes. The number of significant genes increases with larger effect sizes, reflecting the relationship between fold change and statistical significance.
-
-A small subset of genes displays both very high fold changes and strong statistical support, representing the most robust candidates involved in the heat stress response. These likely correspond to key regulatory or stress-response genes.
 
 Together, the MA and volcano plots indicate that heat stress induces a strong but selective transcriptional response. While most genes remain stable, a defined subset shows significant and biologically meaningful changes in expression, consistent with activation of specific stress-response pathways rather than a global shift in gene expression.
 
