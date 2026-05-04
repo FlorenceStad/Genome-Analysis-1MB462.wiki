@@ -1,20 +1,20 @@
-The third part of the project focused on structural annotation of chromosome 3. The workflow included repeat masking, RNA-seq read mapping, and gene structure prediction using BRAKER3. The goal was to generate gene models supported by transcript evidence, and to assess their completeness and biological relevance.
+The third part of the project focused on structural annotation of Chromosome 3, including repeat masking, gene prediction, and functional annotation of predicted proteins.
 
 ---
 
 # 1. Repeat Masking
-RepeatMasker was used to identify and soft-mask repetitive regions in the polished Chromosome 3 assembly prior to gene prediction. Masking is an important preprocessing step because repetitive sequences can otherwise be misidentified as protein-coding genes, leading to inflated gene counts and incorrect gene structures.
+RepeatMasker was used to soft-mask repetitive regions in the polished assembly prior to gene prediction. This step reduces the risk of misannotating repetitive sequences as protein-coding genes.
 
-The masking was performed using the Embryophyta repeat database and soft-masking (-xsmall), which converts repetitive regions to lowercase letters while preserving sequence information.
+Masking was performed using the Embryophyta repeat database with soft-masking (-xsmall), which converts repetitive regions to lowercase letters while preserving sequence information.
 
-The RepeatMasker output showed:
+Results:
 - Total genome size: 17,023,506 bp
-- Number of sequences: 58 contigs
+- Contigs: 58 
 - GC content: 41.76%
 - Bases masked: 192,562 bp
 - Percentage masked: 1.13%
 
-All identified repeats belonged to simple repeats, while no interspersed transposable elements (LINEs, SINEs, LTRs, DNA transposons) were detected.
+Only simple repeats were identified, while no major transposable element classes were detected. The low repeat content likely reflects limitations of the reference repeat database for this species.
 
 The proportion of masked bases is very low (1.13%) compared to typical plant genomes, which suggests that the repeat content is likely underestimated. This is probably due to the use of a general Embryophyta repeat database, which may not capture species-specific repeats in Niphotrichum japonicum.
 
@@ -35,22 +35,26 @@ However, the RNA-seq mapping rate was relatively low (~8–9%), which likely lim
 ---
 
 # 3. Structural annotation with BRAKER3
-Structural annotation was performed using BRAKER3 within a Singularity container. BRAKER integrates GeneMark-ETP and AUGUSTUS to predict gene structures based on RNA-seq evidence. Initial attempts were made to run BRAKER with both RNA-seq and homologous protein evidence (ETP mode), but these runs failed due to issues with AUGUSTUS optimization. As a result, the final annotation was performed using RNA-seq data only (ET mode).
+Structural annotation was performed using BRAKER3, which integrates GeneMark and AUGUSTUS for gene prediction based on genomic sequence and RNA-seq evidence.
 
-In this configuration, BRAKER was run using the soft-masked genome and RNA-seq BAM files as input. The pipeline automatically trained gene prediction models and generated genome-wide gene annotations.
+Initial runs combining RNA-seq and protein homology (ETP mode) failed due to optimization issues in AUGUSTUS. The final annotation was therefore performed using RNA-seq-supported prediction only (ET mode).
 
-The final BRAKER3 annotation resulted in 3,155 predicted genes and 3,833 protein sequences. The slightly higher number of proteins reflects the presence of alternative transcripts. Compared to earlier runs (~42,000 predicted genes), this result is more biologically plausible and indicates successful model training using RNA-seq evidence only (ET mode). The relatively low gene count is expected since the analysis was limited to a single chromosome and further constrained by low RNA-seq mapping rates (~8–9%), which likely reduced transcript support for gene prediction.
+BRAKER3 produced:
+- 3,155 predicted genes
+- 3,833 predicted proteins
 
-However, the reliance on RNA-seq data alone, combined with the low mapping rate, likely reduced sensitivity and caused many genes to be missed.
+The slightly higher number of proteins reflects the presence of alternative transcripts. Compared to earlier runs (~42,000 predicted genes), this result is more biologically plausible and indicates successful model training using RNA-seq evidence only (ET mode). 
+
+The gene count is relatively low compared to full plant genomes, which is consistent with the analysis being restricted to a single chromosome and limited transcript evidence.
+
+Overall, the resulting gene models represent a conservative but biologically plausible annotation set.
 
 ---
 
 # 4. Assessment of annotation completeness 
-To evaluate the completeness and biological quality of the predicted gene set, BUSCO was used. BUSCO assesses the presence of conserved single-copy orthologs expected in a given lineage.
+BUSCO analysis was performed using the embryophyta_odb10 dataset (1,614 conserved orthologs). BUSCO assesses the presence of conserved single-copy orthologs expected in a given lineage.
 
-The analysis was performed using the embryophyta_odb10 dataset,  which contains 1,614 conserved single-copy orthologs expected in land plants. The BRAKER3 predicted protein set was used as input.
-
-The results were:
+Results:
 
 * Complete BUSCOs (C): 9.5%
 * Single-copy (S): 6.9%
@@ -58,7 +62,7 @@ The results were:
 * Fragmented BUSCOs (F): 0.6%
 * Missing BUSCOs (M): 89.9%
 
-The very low completeness indicates that the current BRAKER3 annotation likely underperforms in terms of recovering conserved gene content expected in plant genomes.
+The low completeness reflects the chromosome-level scope of the dataset rather than full genome representation.
 
 This is likely due to several factors:
 
