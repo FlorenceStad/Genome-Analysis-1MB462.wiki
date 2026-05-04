@@ -110,7 +110,7 @@ Then most of my time was spent on writing on my project wiki, as well as pushing
 
 ---
 
-** May 4th ** 
+**May 4th** 
 Worked on the project wiki. Investigated possible further analyses for higher grades.
 
 ---
