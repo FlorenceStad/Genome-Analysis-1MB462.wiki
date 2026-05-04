@@ -72,9 +72,35 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 ---
 
 # 5. Functional Annotation of Predicted Proteins - (2109 annoterade protein! - få in nånstans) (eggNOG)
-Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization.
+Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization. The annotation assigned functional information to approximately 55% of the predicted protein-coding genes, while the remaining genes lacked annotation, likely due to the non-model nature of the organism and limited representation in reference databases.
 
-Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
+Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications. 
+
+""" Mina go termener? 
+GO:0008150 (biological process)
+GO:0003674 (molecular function)
+GO:0005575 (cellular component)
+Gene Ontology (GO) annotation showed that the predicted genes are associated with a broad range of biological processes, molecular functions, and cellular components. The predominance of general GO categories reflects the inclusion of high-level functional classifications.
+
+det här är top-level GO terms
+Det här är inte specifika funktioner, bara breda kategorier.
+Tolkning: generna täcker breda biologiska funktioner (som väntat)
+
+"""
+
+""" kegg: / enzymklasser (kolumn 11)
+
+Du fick mest:
+“-” (1664) → ingen KEGG annotation
+några enzymklasser (t.ex. 2.7.11.1)
+betyder: relativt få gener kunde kopplas till specifika pathways
+Tolkning: normalt för icke-modellorganism
+KEGG är mer restriktivt än GO
+
+Only a subset of genes could be assigned to specific enzymatic functions or pathways, indicating limited pathway-level annotation. This is expected for non-model organisms where many genes lack well-characterized homologs.
+"""
+
+Functional annotation revealed genes involved in transcriptional regulation, signal transduction, and stress-related processes, including transcription factors, protein kinases, and peroxidases. These functional categories are consistent with expected cellular responses to environmental stress such as heat treatment.
 
 Functional information could be assigned to a subset of the predicted protein-coding genes, while a substantial fraction remained unannotated. This is expected given the limited representation of non-model organisms in reference databases and the evolutionary distance to well-characterized species.
 
@@ -83,10 +109,3 @@ The annotated genes were associated with a broad range of biological functions, 
 However, the absence of quantitative summary statistics (e.g. proportion of annotated genes) limits the ability to fully assess annotation completeness and should be included to strengthen the analysis.
 
 Overall, the functional annotation provides a foundation for biological interpretation of predicted gene models and enables integration with differential expression results in downstream analyses.
-
-
-
-
-
-
-
