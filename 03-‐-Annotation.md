@@ -71,7 +71,7 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 
 ---
 
-# 5. Functional Annotation of Predicted Proteins
+# 5. Functional Annotation of Predicted Proteins - (2109 annoterade protein! - få in nånstans) (eggNOG)
 Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization.
 
 Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
@@ -83,5 +83,10 @@ The annotated genes were associated with a broad range of biological functions, 
 However, the absence of quantitative summary statistics (e.g. proportion of annotated genes) limits the ability to fully assess annotation completeness and should be included to strengthen the analysis.
 
 Overall, the functional annotation provides a foundation for biological interpretation of predicted gene models and enables integration with differential expression results in downstream analyses.
+
+
+
+
+
 
 
