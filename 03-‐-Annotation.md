@@ -99,7 +99,11 @@ Only a subset of genes could be assigned to specific enzymatic functions or KEGG
 This limited pathway-level annotation is expected for non-model organisms, as KEGG assignments require well-characterized homologs and are generally more restrictive than GO annotations
 
 ## Functional categories and biological relevance
-Functional annotation revealed genes involved in transcriptional regulation, signal transduction, and stress-related processes, including transcription factors, protein kinases, and peroxidases. These categories are consistent with known cellular responses to environmental stress.
+Functional annotation revealed genes involved in transcriptional regulation, signal transduction, and stress-related processes, including transcription factors, protein kinases, and peroxidases. These categories are consistent with known cellular responses to environmental stress. In addition to these broad categories, specific functional annotations included proteins such as transcription factors, protein kinases, peroxidases, kinesins, and zinc finger proteins. These functions represent key components of cellular regulation, signaling, transport, and DNA binding.
 
-The presence of these functions supports the RNA-seq results, where a subset of genes showed strong differential expression under heat stress conditions. In particular, genes related to regulation and stress response are likely contributors to the observed transcriptional changes.
+Notably, the presence of peroxidases suggests involvement in oxidative stress response, while protein kinases and transcription factors indicate active regulation and signal transduction under heat stress conditions.
+
+Interestingly, several genes were annotated with functions related to “transposition, RNA-mediated,” which may indicate transposon activity or repeat-associated elements. This observation is consistent with the relatively low repeat masking observed in the genome and suggests that repetitive elements may contribute to the gene content.
+
+Together, the presence of these functional categories supports a biologically coherent heat stress response. In particular, the identification of regulatory and stress-related proteins strengthens the link between functional annotation and the differential expression results, indicating that the observed transcriptional changes reflect activation of specific cellular pathways rather than random variation.
 
