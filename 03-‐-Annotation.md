@@ -72,25 +72,16 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 ---
 
 # 5. Functional Annotation of Predicted Proteins
-Functional annotation was performed using eggNOG-mapper, which assigns functional information based on orthology relationships. This step complements structural annotation by providing biological interpretation of predicted genes.
+Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as _Niphotrichum japonicum_, where many genes lack direct experimental characterization.
 
-Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The output included:
+Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
 
-* Gene Ontology (GO) terms
-* KEGG pathway assignments
-* Pfam domain annotations
-* Orthologous group classifications
+Functional information could be assigned to a subset of the predicted protein-coding genes, while a substantial fraction remained unannotated. This is expected given the limited representation of non-model organisms in reference databases and the evolutionary distance to well-characterized species.
 
-Functional annotation using eggNOG-mapper assigned functional information to a subset of the predicted protein-coding genes. A proportion of the proteins could be assigned Gene Ontology (GO) terms, KEGG pathways, and orthologous group classifications, while the remaining proteins lacked annotation, likely due to the non-model status of the organism.
+The annotated genes were associated with a broad range of biological functions, including metabolism, cellular processes, and information storage. Notably, functions related to stress response and protein folding were identified, which is consistent with the transcriptional changes observed under heat stress conditions. Several differentially expressed genes were associated with these functional categories, further supporting the biological relevance of the RNA-seq results.
 
-The annotated genes were associated with a wide range of biological processes, including metabolism, cellular processes, and information storage. Notably, several functional categories related to stress response and protein folding were identified, which is consistent with the observed transcriptional response under heat stress conditions.
+However, the absence of quantitative summary statistics (e.g. proportion of annotated genes) limits the ability to fully assess annotation completeness and should be included to strengthen the analysis.
 
-However, a substantial fraction of genes remained unannotated, reflecting limitations in available reference databases and the evolutionary distance to well-characterized model organisms.
+Overall, the functional annotation provides a foundation for biological interpretation of predicted gene models and enables integration with differential expression results in downstream analyses.
 
-Several differentially expressed genes identified in the RNA-seq analysis were associated with stress-related functions, supporting the biological relevance of the observed heat response.
 
-Because _Niphotrichum japonicum_ is a non-model organism, many predicted genes lack direct functional annotation. eggNOG-mapper enables transfer of functional information from evolutionarily related proteins, allowing biological interpretation of gene models.
-
-However, quantitative results (e.g. proportion of annotated genes) were not included here and should be reported to support interpretation.
-
-This functional annotation provides a basis for downstream biological analysis, particularly in combination with differential expression results.
