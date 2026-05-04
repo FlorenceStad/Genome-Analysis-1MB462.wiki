@@ -61,13 +61,19 @@ However, due to the limited genomic scope and reduced read counts, these results
 To assess the quality and structure of the RNA-seq data, several standard DESeq2 visualizations were generated. 
 
 ## PCA plot
-Principal Component Analysis showed separation between control and heat-treated samples, indicating that the experimental condition is a major source of variation in the dataset.
+To assess overall expression patterns and sample relationships, principal component analysis (PCA) was performed using variance-stabilized transformed (VST) counts from DESeq2. The PCA revealed a clear separation between control and heat-treated samples along the first principal component (PC1), indicating that experimental condition is the primary driver of variation in the dataset. This suggests that heat stress induces a strong and coordinated transcriptional response affecting a large proportion of the transcriptome, which is consistent with expectations for a differential expression study.
+
+Within each condition, additional variation was observed along PC2, indicating sources of variation independent of treatment. These may include biological heterogeneity between replicates or technical factors such as differences in library preparation, sequencing depth, RNA quality, or other unmeasured covariates.
+
+Notably, one control sample showed a strong deviation along PC2, clustering separately from the other control replicates. While this sample follows the expected pattern along PC1 (i.e. grouping with controls), its divergence along PC2 suggests that it does not share the same global expression profile as the other control samples. This behavior is consistent with a potential outlier and may reflect technical artifacts (e.g. library preparation issues or sequencing variability) or underlying biological differences. This observation should be taken into account in downstream analyses.
 
 |PCA|
 |------|
 |<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/2dffb316-5485-445f-ad07-bc21b3bce66a" /> |
 
-Figure 2. PCA plot of ...
+Figure 2. PCA plot of variance-stabilized RNA-seq expression data showing separation of control and heat-treated samples along PC1.
+
+Overall, the PCA indicates that the dataset is strongly structured by treatment condition, with a clear global effect of heat stress on gene expression, while secondary sources of variation are also present and should be considered when interpreting downstream results.
 
 ## MA plot
 The MA plot shows the relationship between mean expression and log2 fold change, confirming the presence of differentially expressed genes across a range of expression levels.
