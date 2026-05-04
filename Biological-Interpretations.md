@@ -33,6 +33,7 @@ The presence of these annotated functions among the predicted and differentially
 | Transposon-related (RNA-mediated) | 6 | Potential mobile element activity / genome plasticity |
 
 A summary of functional categories among DEGs is provided in Table 1, highlighting the predominance of regulatory, signaling, and stress-related proteins.
+
 ---
 
 # Limitations
