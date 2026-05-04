@@ -65,7 +65,7 @@ Principal Component Analysis showed separation between control and heat-treated 
 
 |PCA|
 |------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/2dffb316-5485-445f-ad07-bc21b3bce66a" /> |
+|<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/2dffb316-5485-445f-ad07-bc21b3bce66a" /> |
 
 Figure 2. PCA plot of ...
 
@@ -74,7 +74,7 @@ The MA plot shows the relationship between mean expression and log2 fold change,
 
 |MA plot|
 |------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/4d1ab6d3-48fb-4dac-bc44-7652ea425590" /> |
+|<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4d1ab6d3-48fb-4dac-bc44-7652ea425590" /> |
 
 Figure 3. MA plot of ...
 
@@ -83,7 +83,7 @@ The volcano plot highlights significantly differentially expressed genes based o
 
 |Volcano plot|
 |------|
-|<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/12944141-b101-4e80-a94e-8553deb01e38" /> |
+|<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/12944141-b101-4e80-a94e-8553deb01e38" /> |
 
 Figure 4. Volcano plot of ...
 
