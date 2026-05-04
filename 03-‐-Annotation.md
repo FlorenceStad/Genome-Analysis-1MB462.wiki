@@ -81,6 +81,14 @@ Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based
 * Pfam domain annotations
 * Orthologous group classifications
 
+Functional annotation using eggNOG-mapper assigned functional information to a subset of the predicted protein-coding genes. A proportion of the proteins could be assigned Gene Ontology (GO) terms, KEGG pathways, and orthologous group classifications, while the remaining proteins lacked annotation, likely due to the non-model status of the organism.
+
+The annotated genes were associated with a wide range of biological processes, including metabolism, cellular processes, and information storage. Notably, several functional categories related to stress response and protein folding were identified, which is consistent with the observed transcriptional response under heat stress conditions.
+
+However, a substantial fraction of genes remained unannotated, reflecting limitations in available reference databases and the evolutionary distance to well-characterized model organisms.
+
+Several differentially expressed genes identified in the RNA-seq analysis were associated with stress-related functions, supporting the biological relevance of the observed heat response.
+
 Because _Niphotrichum japonicum_ is a non-model organism, many predicted genes lack direct functional annotation. eggNOG-mapper enables transfer of functional information from evolutionarily related proteins, allowing biological interpretation of gene models.
 
 However, quantitative results (e.g. proportion of annotated genes) were not included here and should be reported to support interpretation.
