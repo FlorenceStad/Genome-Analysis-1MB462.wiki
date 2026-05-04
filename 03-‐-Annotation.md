@@ -74,7 +74,7 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 # 5. Functional Annotation of Predicted Proteins
 Functional annotation was performed using eggNOG-mapper, which assigns functional information based on orthology relationships. This step complements structural annotation by providing biological interpretation of predicted genes.
 
-Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs.. The output included:
+Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs. The output included:
 
 * Gene Ontology (GO) terms
 * KEGG pathway assignments
