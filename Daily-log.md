@@ -109,6 +109,11 @@ Quality control and visualization of the results were carried out, including: Pr
 Then most of my time was spent on writing on my project wiki, as well as pushing up interesting results to the git.
 
 ---
+
+** May 4th ** 
+Worked on the project wiki. Investigated possible further analyses for higher grades.
+
+---
 # Encountered Issues:
 Throughout the project, multiple technical and methodological challenges were encountered. These issues affected several stages of the workflow, from preprocessing to differential expression analysis. Below is a summary of the main problems and how they were resolved. Also some potential impacts on the results. Many of the encountered issues were related to: 
 
