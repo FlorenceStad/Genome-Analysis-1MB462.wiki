@@ -15,6 +15,10 @@ Conversely, downregulated genes may be associated with:
 
 The relatively balanced number of up- and downregulated genes suggests a coordinated reprogramming of cellular activity rather than a simple activation or repression response.
 
+Functional annotation further supports this interpretation by identifying genes associated with transcriptional regulation, signal transduction, and oxidative stress response, including transcription factors, protein kinases, and peroxidases. These functional categories are consistent with known cellular responses to heat stress, where signaling pathways and regulatory proteins coordinate protective mechanisms.
+
+The presence of these annotated functions among the predicted and differentially expressed genes strengthens the biological relevance of the observed transcriptional patterns and indicates that the response is not random, but reflects activation of specific stress-response pathways.
+
 ---
 
 # Limitations
