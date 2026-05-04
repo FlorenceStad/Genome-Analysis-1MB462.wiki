@@ -19,6 +19,20 @@ Functional annotation further supports this interpretation by identifying genes 
 
 The presence of these annotated functions among the predicted and differentially expressed genes strengthens the biological relevance of the observed transcriptional patterns and indicates that the response is not random, but reflects activation of specific stress-response pathways.
 
+### Table 1. Functional annotation summary of differentially expressed genes (DEGs)
+
+| Functional category | Count (DEGs) | Biological interpretation |
+|--------------------|--------------|---------------------------|
+| Unannotated proteins | 94 | No functional assignment (novel/divergent genes) |
+| Transcription factors (e.g. Dof, zinc finger) | 10 | Gene regulation and transcriptional control |
+| Protein kinases / signaling proteins (incl. LRR receptors) | 16 | Signal transduction and stress signaling |
+| Peroxidases | 8 | Oxidative stress response (ROS detoxification) |
+| Kinesins / motor proteins | 9 | Intracellular transport and cellular organization |
+| WD40 repeat proteins | 8 | Protein–protein interactions and regulatory scaffolding |
+| Light-harvesting complex proteins | 8 | Photosynthesis-related adjustment to stress |
+| Transposon-related (RNA-mediated) | 6 | Potential mobile element activity / genome plasticity |
+
+A summary of functional categories among DEGs is provided in Table 1, highlighting the predominance of regulatory, signaling, and stress-related proteins.
 ---
 
 # Limitations
