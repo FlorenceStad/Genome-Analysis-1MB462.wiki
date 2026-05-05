@@ -31,7 +31,7 @@ This limitation also affects gene expression quantification and reduces sensitiv
 # 2. Gene expression quantification
 Gene-level counts were generated using featureCounts based on the BRAKER3 annotation. Only reads overlapping annotated gene features were included.
 
-Due to the limited genomic scope and low mapping rate, a relatively small fraction of reads could be assigned to genes, reducing overall count depth for expression analysis.
+Due to the limited genomic scope and low mapping rate, a relatively small fraction of reads could be assigned to genes, reducing overall count depth for expression analysis. The number of assigned reads per sample was relatively low, consistent with the low mapping rate, which may reduce statistical power in downstream analyses.
 
 ---
 
