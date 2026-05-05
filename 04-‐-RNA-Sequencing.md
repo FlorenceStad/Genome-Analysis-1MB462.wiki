@@ -42,7 +42,7 @@ Differential expression analysis was performed using DESeq2. After normalization
 - 380 genes significantly downregulated
 - Total significant DEGs (padj < 0.1): ~755 genes
 
-The balanced number of up- and downregulated genes suggests that heat stress induces a coordinated transcriptional reprogramming rather than a unidirectional response.
+The number of DEGs (~755) is relatively high considering that only a single chromosome was analyzed, suggesting that Chromosome 3 contains multiple genes responsive to heat stress. The balanced number of up- and downregulated genes suggests that heat stress induces a coordinated transcriptional reprogramming rather than a unidirectional response.
 
 This pattern is consistent with activation of stress-response pathways while simultaneously downregulating processes related to growth and normal cellular activity.
 
