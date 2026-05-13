@@ -110,8 +110,28 @@ Then most of my time was spent on writing on my project wiki, as well as pushing
 
 ---
 
-**May 4th** 
+**May 5th** 
 Worked on the project wiki. Investigated possible further analyses for higher grades.
+
+---
+
+**May 6th** 
+Started working with tasks for higher grades. Mostly focused on GO and KEGG analysis
+
+---
+
+**May 8th** 
+Troubleshooting the GO and KEGG analysis pipelines, seems to be no results so far (?)
+
+---
+
+**May 11th** 
+ GO and KEGG analysis was complete, there where no results... Started the HiC scaffold assembly for higher grades.
+
+---
+
+**May 13th** 
+A lot of troubleshooting the HiC scaffold assembly. Also did a lot of visualisations. The bandage for the assembly, heatmap for the DESeq2 and looking into visualising the the Gene Annotation
 
 ---
 # Encountered Issues:
