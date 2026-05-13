@@ -69,8 +69,15 @@ To assess the quality and structure of the RNA-seq data, several standard DESeq2
 
 ## Heatmap
 
-<img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" />
+To visualize the expression patterns of the most variable genes, a heatmap was generated for the top 20 genes with the highest variance across all samples (Figure 1). The genes were selected based on their row variance, and hierarchical clustering was performed using Euclidean distance for both samples and genes.
 
+The resulting heatmap shows a separation of the data, with samples clustering into their respective treatment groups: control and heat-treated. The hierarchical clustering correctly identifies 'Control_1', 'Control_2', 'Control_3' as one group, and the three heat-treated replicates as another. A subset of the top 20 genes, which includes g3083, g3081, g313, g1876, g1877, g1127, g285, g2376, g238, and g239, shows lower relative expression in the heat-treated samples (indicated by blue colors). The remaining genes (e.g., g2447, g274, g1439) show elevated expression under heat stress (indicated by red colors), with Control_1 potentially showing slightly higher baseline levels than other controls. This distinct, condition-specific expression pattern confirms the quality of the differential expression analysis.
+
+|Heatmap|
+|------|
+|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" /> |
+
+Figure 1. Hierarchical clustering and expression heatmap of the top 20 variable genes. 
 
 ## PCA plot
 
@@ -82,7 +89,7 @@ One control sample showed deviation along PC2, suggesting potential technical va
 |------|
 |<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/2dffb316-5485-445f-ad07-bc21b3bce66a" /> |
 
-Figure 1. PCA plot of variance-stabilized RNA-seq expression data showing separation of control and heat-treated samples along PC1.
+Figure 2. PCA plot of variance-stabilized RNA-seq expression data showing separation of control and heat-treated samples along PC1.
 
 ## MA anc Volcano plot
 MA and volcano plots confirmed the structure of differential expression:
