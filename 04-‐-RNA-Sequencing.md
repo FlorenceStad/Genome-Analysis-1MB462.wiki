@@ -75,7 +75,7 @@ The resulting heatmap shows a separation of the data, with samples clustering in
 
 |Heatmap|
 |------|
-|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" /> |
+|<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" /> |
 
 Figure 1. Hierarchical clustering and expression heatmap of the top 20 variable genes. 
 
