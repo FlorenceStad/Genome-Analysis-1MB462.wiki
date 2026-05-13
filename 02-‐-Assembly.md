@@ -84,3 +84,13 @@ Results:
 The low completeness is expected, as the analysis is based on a single chromosome rather than a complete genome. BUSCO scores therefore reflect genome fragmentation across chromosomes rather than assembly quality issues.
 
 The presence of complete BUSCO genes indicates that gene-containing regions are correctly assembled within Chromosome 3, despite the high proportion of missing genes due to incomplete genomic representation.
+
+---
+
+# 6. Assembly visualization (Bandage)
+
+To visualize the structural organization of the assembly, Bandage was used, enabling a high-level inspection of how contigs are connected within the de Bruijn/repeat graph generated during the assembly process. The visualization reveals a relatively complex but connected graph, where several large linear components are dominant. This is consistent with a highly fragmented yet structurally stable draft assembly.
+
+Smaller branches and isolated nodes are likely associated with repetitive regions or low-coverage sequences, which also aligns with the limitations observed in the BUSCO analysis. Overall, the Bandage visualization supports the conclusion that the global assembly structure is robust, although some fragmentation remains due to biological repeats and technical constraints inherent to long-read-based assembly approaches.
+
+Figure 1. Bandage visualization of the genome assembly for chromosome 3. The graph illustrates contig connectivity and structural complexity in the assembly following Flye assembly and subsequent processing.
