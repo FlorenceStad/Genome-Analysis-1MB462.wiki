@@ -67,6 +67,11 @@ Overall, the DEGs represent a biologically coherent response to heat stress, inv
 # 5. Quality control and visualization of expression data
 To assess the quality and structure of the RNA-seq data, several standard DESeq2 visualizations were generated. 
 
+## Heatmap
+
+<img width="545" height="682" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" />
+
+
 ## PCA plot
 
 PCA of variance-stabilized expression data showed a clear separation between control and heat-treated samples along PC1, indicating that treatment condition is the main driver of variation.
@@ -94,6 +99,7 @@ Figure 3a. MA plot of variance-stabilized expression data showing log2 fold chan
 Figure 3b. Volcano plot showing statistical significance (−log10 adjusted p-value) versus log2 fold change.
 
 Together, the MA and volcano plots indicate that heat stress induces a strong but selective transcriptional response. While most genes remain stable, a defined subset shows significant and biologically meaningful changes in expression, consistent with activation of specific stress-response pathways rather than a global shift in gene expression.
+
 
 
 
