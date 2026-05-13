@@ -93,4 +93,8 @@ To visualize the structural organization of the assembly, Bandage was used, enab
 
 Smaller branches and isolated nodes are likely associated with repetitive regions or low-coverage sequences, which also aligns with the limitations observed in the BUSCO analysis. Overall, the Bandage visualization supports the conclusion that the global assembly structure is robust, although some fragmentation remains due to biological repeats and technical constraints inherent to long-read-based assembly approaches.
 
+|Assembly|
+|------|
+|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/a57e8713-aed9-491a-bd1d-25b230337e46" /> |
+
 Figure 1. Bandage visualization of the genome assembly for chromosome 3. The graph illustrates contig connectivity and structural complexity in the assembly following Flye assembly and subsequent processing.
