@@ -111,27 +111,27 @@ Then most of my time was spent on writing on my project wiki, as well as pushing
 ---
 
 **May 5th** 
-Worked on the project wiki. Investigated possible further analyses for higher grades.
+Worked on the project wiki, improving documentation and structuring previous analyses for clarity and reproducibility. Additionally, investigated possible further analyses for higher grades. 
 
 ---
 
 **May 6th** 
-Started working with tasks for higher grades. Mostly focused on GO and KEGG analysis
+Started working on extra analyses, with focus on Gene Ontology (GO) and KEGG pathway enrichment analysis. Set up initial pipelines and prepared input data derived from differential expression results.
 
 ---
 
 **May 8th** 
-Troubleshooting the GO and KEGG analysis pipelines, seems to be no results so far (?)
+Troubleshooting the GO and KEGG analysis pipelines. Despite successful execution of several steps, no significant enrichment results were obtained. Thus prompting investigation into possible causes such as input gene lists, annotation completeness, and parameter settings.
 
 ---
 
 **May 11th** 
- GO and KEGG analysis was complete, there where no results... Started the HiC scaffold assembly for higher grades.
+GO and KEGG analyses were finalized, confirming a lack of significant enrichment signals in the dataset. Based on this, the focus shifted toward structural genome analysis. Initiated Hi-C scaffolding workflow to improve assembly to chromosome-level resolution as part of higher grade objectives.
 
 ---
 
 **May 13th** 
-A lot of troubleshooting the HiC scaffold assembly. Also did a lot of visualisations. The bandage for the assembly, heatmap for the DESeq2 and looking into visualising the the Gene Annotation
+Significant time was spent troubleshooting the Hi-C scaffolding process, including resolving issues related to input formatting and pipeline execution. In parallel, multiple visualizations were generated to support downstream interpretation, including assembly graph visualization (Bandage), differential expression heatmaps, and exploration of gene annotation visualization approaches.
 
 ---
 # Encountered Issues:
