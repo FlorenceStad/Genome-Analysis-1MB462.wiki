@@ -3,9 +3,7 @@ The final stage of the analysis focused on two extra analyses
 
 # Gene enrichment analysis DEGs in N. japonicum.
 
-Gene enrichment analysis was done as an additional functional interpretation of the differentially expressed genes (DEGs) identified in the RNA-seq analysis. This was done using gene ontology (GO) and KEGG pathway-based approaches integrated with eggNOG functional annotations.
-
-The aim was to determine whether DEGs were enriched in specific biological processes or pathways and to assess whether the heat stress response in N. japonicum Chromosome 3 could be linked to coordinated functional modules.
+Gene enrichment analysis was done as an additional functional interpretation of the differentially expressed genes (DEGs) identified in the RNA-seq analysis. The aim was to determine whether the observed transcriptional changes in N. japonicum Chromosome 3 were associated with specific biological processes or metabolic pathways. This was done using gene ontology (GO) and KEGG pathway-based approaches using functional annotations derived from eggNOG.
 
 ## Gene Ontology (GO) enrichment analysis
 
@@ -17,22 +15,41 @@ GO enrichment analysis was performed using DEGs mapped to GO terms from eggNOG a
 
 Despite these attempts, no significantly enriched GO terms were identified. To ensure that this result was not due to technical issues, multiple pipeline versions were tested, including different merging strategies between DEG and annotation datasets. All approaches consistently resulted in no statistically significant GO enrichment.
 
-The lack of GO enrichment is likely due to a combination of factors, but the factor that most likely caused these results is the fact that the analysis was restricted to a single chromosome, limiting gene background size. A other huge factor is that the number of GO-mapped DEGs was relatively low compared to the total gene set.
+The lack of GO enrichment is likely due to a combination of factors, the biggest being the fact that the analysis was restricted to a single chromosome, limiting gene background size. A other factor is that the number of GO-mapped DEGs was relatively low compared to the total gene set.
 
 ## KEGG pathway enrichment analysis
 
-KEGG-based analysis was performed using eggNOG-derived KEGG Ortholog (KO) annotations. A gene-to-KO mapping was constructed and used to evaluate functional enrichment. Similar to GO analysis, no statistically significant KEGG pathways were identified (clusterProfiler enrichment test, adjusted p-value < 0.05).
+KEGG-based analysis was performed using eggNOG-derived KEGG Ortholog (KO) derived from eggNOG. A gene-to-KO mapping was constructed and tested for enrichment using standard over-representation analysis (clusterProfiler). Similar to GO analysis, no statistically significant KEGG pathways were identified after multiple testing correction (clusterProfiler enrichment test, adjusted p-value < 0.05). 
 
-However, inspection of KEGG ortholog frequency revealed that several functional categories were repeatedly represented among DEGs. The most frequent KEGG ortholog groups included: K08912, K08913, K00430, K04733, and K20929. These represent general functional protein categories rather than specific metabolic pathways.
+This indicates that the heat stress response on Chromosome 3 is not driven by a small number of strongly enriched metabolic or signaling pathways.
 
-Since pathway-level enrichment was not significant, a complementary analysis was performed by quantifying KEGG ortholog occurrences among DEGs. This revealed a set of moderately repeated functional elements (2–4 genes per KO category), suggesting that DEGs are functionally diverse, no single metabolic or signaling pathway dominates the response and the transcriptional response is likely distributed across multiple cellular processes
+## KEGG ortholog frequency analysis
 
+To further explore functional signals beyond pathway-level enrichment, a frequency-based analysis of KEGG orthologs was performed among DEGs (Figure 1).
 
-<img width="1000" height="700" alt="kegg_top_counts" src="https://github.com/user-attachments/assets/00340efe-4cd5-42e0-8c77-1a4bc7d7ea2f" />
+This approach revealed that several KEGG ortholog groups were repeatedly represented among DEGs, including:
 
-The enrichment analyses suggest that heat stress induces a broad transcriptional response on Chromosome 3
-and that there is no evidence of strong pathway-level enrichment
+* ko:K08912
+* ko:K08913
+* ko:K00430
+* ko:K04733
+* ko:K20929
 
+These correspond to general functional protein categories rather than discrete metabolic pathways.
+
+<img width="200" height="150" alt="kegg_top_counts" src="https://github.com/user-attachments/assets/00340efe-4cd5-42e0-8c77-1a4bc7d7ea2f" />
+
+Figure 1. Frequency distribution of KEGG Orthologs among differentially expressed genes on Chromosome 3.
+
+The KEGG frequency profile suggests a broad and distributed transcriptional response to heat stress rather than pathway-specific activation. The most frequently observed functional categories indicate:
+
+* Photosynthetic modulation: LHCB-related orthologs (ko:K08912, ko:K08913) suggest restructuring of the light-harvesting complex, consistent with reduced photodamage under heat stress.
+* Oxidative stress response: Peroxidases (ko:K00430) and related enzymes indicate activation of reactive oxygen species detoxification mechanisms.
+* Signal transduction: Protein kinases (ko:K04733) reflect activation of regulatory signaling pathways controlling stress-responsive gene expression.
+
+Overall, the enrichment analyses indicate that no statistically significant GO or KEGG pathway enrichment was detected and that functional changes are instead distributed across multiple gene families. KEGG ortholog frequency analysis further reveals a biologically coherent but non-pathway-specific stress response
+
+This suggests that heat stress induces a broad transcriptional reprogramming of Chromosome 3 rather than the activation of discrete metabolic pathways.
 
 ---
 
