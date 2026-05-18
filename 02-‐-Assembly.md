@@ -91,7 +91,7 @@ The presence of complete BUSCO genes indicates that gene-containing regions are 
 
 To visualize the structural organization of the assembly, Bandage was used, enabling a high-level inspection of how contigs are connected within the de Bruijn/repeat graph generated during the assembly process. The visualization reveals a relatively complex but connected graph, where several large linear components are dominant. This is consistent with a highly fragmented yet structurally stable draft assembly.
 
-Smaller branches and isolated nodes are likely associated with repetitive regions or low-coverage sequences, which also aligns with the limitations observed in the BUSCO analysis. Overall, the Bandage visualization supports the conclusion that the global assembly structure is robust, although some fragmentation remains due to biological repeats and technical constraints inherent to long-read-based assembly approaches.
+Smaller branches and isolated nodes are likely associated with repetitive regions or low-coverage sequences, which also aligns with the limitations observed in the BUSCO analysis. Overall, the Bandage visualization supports the conclusion that the global assembly structure is good, although some fragmentation remains due to biological repeats and technical constraints inherent to long-read-based assembly approaches.
 
 |Assembly|
 |------|
