@@ -22,7 +22,13 @@ Similar to GO analysis, no statistically significant KEGG pathways were identifi
 
 The second extra analysis performed was structural validation of the assembly using Hi-C data. Hi-C provides information about physical proximity between genomic regions in the nucleus, which can be used both for scaffolding and for evaluating the correctness of contig ordering and orientation.
 
+
+
 The Hi-C reads were previously aligned and used together with the YAHS scaffolding pipeline to generate scaffold-level assemblies from the polished contigs. The resulting assembly (yahs.out_scaffolds_final.fa) represents contigs ordered and oriented based on chromatin interaction frequencies. Hi-C scaffolding uses the principle that genomic regions that are physically close in the nucleus will have higher contact frequencies. This allows reconstruction of chromosome-scale structures from fragmented assemblies.
+
+## Quast
+
+## Busco
 
 
 To visualize chromatin interaction patterns, a contact matrix was generated from the Hi-C alignment data using pairtools and cooler.
