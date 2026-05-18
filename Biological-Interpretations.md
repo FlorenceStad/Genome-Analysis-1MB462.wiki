@@ -31,7 +31,6 @@ Together, this distribution indicates that heat stress triggers a coordinated re
 
 The consistency between differential expression patterns, functional annotation, and PCA-based sample separation supports the conclusion that heat stress induces a strong and biologically coherent transcriptional reprogramming.
 
-
 ---
 
 # Limitations
