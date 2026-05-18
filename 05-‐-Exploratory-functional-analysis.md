@@ -19,3 +19,6 @@ Similar to GO analysis, no statistically significant KEGG pathways were identifi
 ---
 
 # Scaffold assembly with HiC data.
+
+<img width="2552" height="2395" alt="min_forsta_hic" src="https://github.com/user-attachments/assets/4409ddb0-84b4-42a3-a832-d0a553f3a6e9" />
+
