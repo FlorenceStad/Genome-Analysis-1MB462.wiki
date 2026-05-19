@@ -74,17 +74,10 @@ The annotation output included Gene Ontology (GO) terms, KEGG pathway assignment
 A substantial fraction of genes remained unannotated, reflecting both database limitations and evolutionary distance to well-characterized organisms.
 
 ## Gene Ontology (GO) annotation
-GO annotation showed that genes are distributed across broad biological process, molecular function, and cellular component categories, including the three main GO domains (biological process, molecular function, cellular component). Most assignments correspond to high-level functional categories rather than specific pathways:
-
-* GO:0008150 (biological process)
-* GO:0003674 (molecular function)
-* GO:0005575 (cellular component)
+GO annotation assigned predicted proteins to functional categories within the three main GO domains: biological process, molecular function, and cellular component. Many annotations corresponded to high-level or generic GO terms, indicating that a large fraction of genes could not be assigned to specific functional roles.
 
 ## KEGG pathway and enzyme annotation
-Only a subset of genes could be assigned to KEGG pathways or enzyme classes. The majority of proteins (~1664) lacked KEGG annotation, while a smaller fraction were associated with enzyme-related functions (e.g. kinase classes such as 2.3.11.1).
-
-This limited pathway coverage is expected for non-model organisms, where reference-based functional assignment is constrained.
+Only a subset of genes could be assigned to KEGG pathways or enzyme classifications based on sequence homology. A substantial proportion of proteins (~1664) lacked KEGG pathway assignment, while a smaller fraction were associated with enzymatic functions, including kinase-related activities (EC numbers).
 
 ## Functional categories and biological relevance
-Overall, functional annotation provides a first overview of the predicted gene set and enables broad categorization of gene functions, but detailed pathway-level interpretation is limited by annotation coverage.
-
+Overall, functional annotation provides a broad overview of gene content and allows general classification of predicted proteins. However, pathway-level interpretation remains limited due to incomplete annotation coverage, which is common in non-model plant species.
