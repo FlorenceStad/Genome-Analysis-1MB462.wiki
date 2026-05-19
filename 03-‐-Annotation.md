@@ -1,7 +1,5 @@
 The third part of the project focused on structural annotation of Chromosome 3, including repeat masking, gene prediction, and functional annotation of predicted proteins.
 
----
-
 # 1. Repeat Masking
 RepeatMasker was used to soft-mask repetitive regions in the polished assembly prior to gene prediction. This step reduces the risk of misannotating repetitive sequences as protein-coding genes.
 
