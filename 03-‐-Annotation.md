@@ -39,9 +39,7 @@ BRAKER3 produced:
 - 3,155 predicted genes
 - 3,833 predicted proteins
 
-The slightly higher number of proteins reflects the presence of alternative transcripts. Compared to earlier runs (~42,000 predicted genes), this result is more biologically plausible and indicates successful model training using RNA-seq evidence only (ET mode). 
-
-The gene count is relatively low compared to full plant genomes, which is consistent with the analysis being restricted to a single chromosome and limited transcript evidence.
+The slightly higher number of proteins reflects the presence of alternative transcripts. The gene count is relatively low compared to full plant genomes, which is consistent with the analysis being restricted to a single chromosome and limited transcript evidence.
 
 Overall, the resulting gene models represent a conservative but biologically plausible annotation set.
 
