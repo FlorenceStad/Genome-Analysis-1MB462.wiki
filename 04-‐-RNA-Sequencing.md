@@ -68,15 +68,17 @@ To assess the quality and structure of the RNA-seq data, several standard DESeq2
 
 ## Heatmap
 
-To visualize the expression patterns of the most variable genes, a heatmap was generated for the top 20 genes with the highest variance across all samples (Figure 1). The genes were selected based on their row variance, and hierarchical clustering was performed using Euclidean distance for both samples and genes.
+A heatmap was generated using the top 20 differentially expressed genes across all samples to visualize global expression patterns. Hierarchical clustering was applied to both genes and samples as part of the heatmap visualization (default settings in DESeq2-based plotting functions).
 
-The resulting heatmap shows a separation of the data, with samples clustering into their respective treatment groups: control and heat-treated. The hierarchical clustering correctly identifies 'Control_1', 'Control_2', 'Control_3' as one group, and the three heat-treated replicates as another. A subset of the top 20 genes, which includes g3083, g3081, g313, g1876, g1877, g1127, g285, g2376, g238, and g239, shows lower relative expression in the heat-treated samples (indicated by blue colors). The remaining genes (e.g., g2447, g274, g1439) show elevated expression under heat stress (indicated by red colors), with Control_1 potentially showing slightly higher baseline levels than other controls. This condition-specific expression pattern suggests that the samples cluster according to condition.
+The resulting heatmap (Figure 1) shows a clear separation between control and heat-treated samples, with replicates clustering according to their experimental condition. This indicates a strong condition-dependent structure in the dataset.
+
+Several genes show consistent up- or downregulation between conditions, contributing to the observed clustering pattern and supporting the presence of a treatment-related transcriptional response.
 
 |Heatmap|
 |------|
-|<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/cc6bdb0f-ccbc-4fa6-9096-7dabae269f03" /> |
+|<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/13d8c84d-cb1a-45e2-b77d-a0b99b2efd9d" /> |
 
-Figure 1. Hierarchical clustering and expression heatmap of the top 20 variable genes. 
+Figure 1. Hierarchical clustering and expression heatmap of the top 20 differentially expressed genes. 
 
 ## PCA plot
 
