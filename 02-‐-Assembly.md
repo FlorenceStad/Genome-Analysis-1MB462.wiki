@@ -65,8 +65,7 @@ Only minor differences were observed between the two assemblies:
 - Small increase in largest contig size
 - No change in number of contigs
 
-These results indicate that polishing mainly improved base-level accuracy rather than altering the structural organization of the assembly, which is expected for Pilon-based correction.
-
+These results indicate that polishing primarily improved base-level accuracy rather than altering the structural organization of the assembly, which is expected for Pilon-based correction.
 
 ---
 
