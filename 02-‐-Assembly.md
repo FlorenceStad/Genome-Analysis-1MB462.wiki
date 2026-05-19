@@ -86,10 +86,9 @@ The low BUSCO completeness is expected to some extent, as the analysis is based 
 ---
 
 # 6. Assembly visualization (Bandage)
+To visualize the structural organization of the assembly, Bandage was used to inspect the graph structure generated during assembly. The visualization shows several large linear components, together with smaller branches and disconnected nodes, indicating a partially fragmented assembly graph.
 
-To visualize the structural organization of the assembly, Bandage was used, enabling a high-level inspection of how contigs are connected within the de Bruijn/repeat graph generated during the assembly process. The visualization reveals a relatively complex but connected graph, where several large linear components are dominant. This is consistent with a highly fragmented yet structurally stable draft assembly.
-
-Smaller branches and isolated nodes are likely associated with repetitive regions or low-coverage sequences, which also aligns with the limitations observed in the BUSCO analysis. Overall, the Bandage visualization supports the conclusion that the global assembly structure is good, although some fragmentation remains due to biological repeats and technical constraints inherent to long-read-based assembly approaches.
+Some of the smaller branches and disconnected regions may correspond to repetitive or low-coverage sequences, although this cannot be confirmed from the graph alone. Overall, the visualization provides a qualitative overview of the assembly structure and highlights areas of fragmentation.
 
 |Assembly|
 |------|
