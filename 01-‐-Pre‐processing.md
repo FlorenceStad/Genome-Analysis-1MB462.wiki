@@ -40,7 +40,7 @@ MultiQC summary of adapter content for (a) whole genome and (b) Chromosome 3 dat
 --- 
 
 # 2. Trimming and Quality Control
-Reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. A sliding window filter was applied to remove low-quality regions, and reads shorter than 50 bp after trimming were discarded.
+Reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. The quality trimming was performed using the following Trimmomatic parameters: SLIDINGWINDOW:4:20 and MINLEN:50. A sliding window of 4 bases was used to scan the reads, and trimming was triggered when the average Phred quality within the window dropped below 20. In addition, reads shorter than 50 bp after trimming were discarded. These thresholds were chosen to remove low-quality regions while retaining the majority of high-quality reads, ensuring a balance between data quality and read retention for downstream assembly and mapping.
 
 Post-trimming quality was evaluated using FastQC to assess improvements in read quality.
 
