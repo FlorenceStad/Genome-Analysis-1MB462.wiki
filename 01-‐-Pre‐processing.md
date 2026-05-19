@@ -13,9 +13,9 @@ Version control was implemented using Git to ensure reproducibility of all scrip
 # 1. Initial Quality Control
 Initial quality control of raw reads was performed using FastQC and summarized with MultiQC for both whole genome and Chromosome 3 datasets (Figure 1–2).
 
-Only paired-end reads (R1 and R2) were used in downstream analyses, as  pairing improves alignment accuracy and reduces uncertainty in the genome reconstruction. Unpaired reads were excluded.
+Only paired-end reads (R1 and R2 together) were used in the downstream analyses, this as they improve the accuracy of read alignment and make genome reconstruction more reliable. Unpaired reads were excluded.
 
-Overall, both datasets showed high sequencing quality. Per base quality scores remained consistently Phred score > 30 across most of the read length, with a slight decline towards the 3’ ends, which is typical for Illumina sequencing.
+Overall, both datasets showed high sequencing quality. The per base quality scores remained consistently Phred score > 30 across most of the read length, with a slight decline towards the 3’ ends, which is typical for Illumina sequencing.
 
 No significant adapter contamination was detected, and GC content distributions were stable and approximately normal, suggesting minimal technical bias or contamination.
 
@@ -40,7 +40,7 @@ MultiQC summary of adapter content for (a) whole genome and (b) Chromosome 3 dat
 --- 
 
 # 2. Trimming and Quality Control
-Chromosome 3 reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. A sliding window approach (4:20) and a minimum read length threshold of 50 bp were applied.
+Reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. A sliding window filter was applied to remove low-quality regions, and reads shorter than 50 bp after trimming were discarded.
 
 Post-trimming quality was evaluated using FastQC to assess improvements in read quality.
 
