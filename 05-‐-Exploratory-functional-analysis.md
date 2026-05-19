@@ -37,7 +37,9 @@ This approach revealed that several KEGG ortholog groups were repeatedly represe
 
 These correspond to general functional protein categories rather than discrete metabolic pathways.
 
-<img width="200" height="150" alt="kegg_top_counts" src="https://github.com/user-attachments/assets/00340efe-4cd5-42e0-8c77-1a4bc7d7ea2f" />
+|KEGG Top Counts|
+|------|
+|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/00340efe-4cd5-42e0-8c77-1a4bc7d7ea2f" /> |
 
 Figure 1. Frequency distribution of KEGG Orthologs among differentially expressed genes on Chromosome 3.
 
@@ -78,9 +80,11 @@ The use of cooler was chosen due to its efficient handling of large Hi-C matrice
 
 The balanced contact matrix was visualized in Python using standard scientific libraries (NumPy, Matplotlib). A log-transformation (log1p) was applied to improve contrast and highlight biologically relevant interaction patterns.
 
-HiC Heatmap
+|HiC Heatmap|
+|------|
+|<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/4409ddb0-84b4-42a3-a832-d0a553f3a6e9" /> |
 
-Figure 1. Hi-C contact matrix for scaffold_1 at 10 kb resolution, log-transformed and ICE-normalized.
+Figure 2. Hi-C contact matrix for scaffold_1 at 10 kb resolution, log-transformed and ICE-normalized.
 
 The resulting heatmap shows:
 
@@ -97,8 +101,4 @@ The filtered regions (white lines) are expected and result from normalization st
 
 Overall, the Hi-C contact map supports the structural integrity of the scaffolded assembly and provides an additional level of validation beyond sequence-based metrics.
 
-
-
-
-<img width="2552" height="2395" alt="min_forsta_hic" src="https://github.com/user-attachments/assets/4409ddb0-84b4-42a3-a832-d0a553f3a6e9" />
 
