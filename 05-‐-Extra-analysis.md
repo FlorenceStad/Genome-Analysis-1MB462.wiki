@@ -48,8 +48,6 @@ A contact matrix was generated using pairtools and cooler, followed by ICE norma
 
 The resulting Hi-C contact map shows a strong diagonal signal, indicating higher interaction frequencies between adjacent genomic regions, which is consistent with expected chromatin organization. Local interaction domains are also visible along the diagonal, suggesting structured higher-order organization.
 
-The largest contig in the Hi-C scaffolded assembly was approximately ... bp. Compared to the assembly without Hi-C scaffolding (2,929,087 bp), this indicates that Hi-C data improved long-range scaffolding and potentially increased contig continuity at chromosome scale.
-
 The balanced contact matrix was visualized in Python using standard scientific libraries (NumPy, Matplotlib). A log-transformation (log1p) was applied to improve contrast and highlight biologically relevant interaction patterns.
 
 |HiC Heatmap|
