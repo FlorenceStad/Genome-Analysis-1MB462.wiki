@@ -25,7 +25,18 @@ The low alignment rate (~8–9%) reflects the fact that RNA-seq reads were mappe
 # 2. Gene expression quantification
 Gene-level read counts were generated using featureCounts based on the BRAKER3 annotation. Only reads overlapping annotated gene regions were included in the count matrix.
 
-Due to the chromosome-level scope of the reference and the low overall mapping rate, only a limited fraction of reads could be assigned to genes, resulting in low count depth across samples. This reduces statistical power for downstream differential expression analysis.
+Tabell
+
+| Metric | Flye | Pilon |
+| :--- | :--- | :--- |
+| Number of Contigs | 58 | 58 |
+| Total length (bp) | 16,991,439 | 17,023,506 |
+| Largest contig (bp) | 2,923,718 | 2,929,087 |
+| N50 (bp) | 1,699,407 | 1,702,741 |
+| GC % | 41,93 | 41,76 |
+
+
+Due to the chromosome-level scope of the reference and the low overall mapping rate, only a limited fraction (6/7%) of reads could be assigned to genes, resulting in low count depth across samples. This reduces statistical power for downstream differential expression analysis.
 
 ---
 
