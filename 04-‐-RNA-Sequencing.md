@@ -70,7 +70,7 @@ To assess the quality and structure of the RNA-seq data, several standard DESeq2
 
 To visualize the expression patterns of the most variable genes, a heatmap was generated for the top 20 genes with the highest variance across all samples (Figure 1). The genes were selected based on their row variance, and hierarchical clustering was performed using Euclidean distance for both samples and genes.
 
-The resulting heatmap shows a separation of the data, with samples clustering into their respective treatment groups: control and heat-treated. The hierarchical clustering correctly identifies 'Control_1', 'Control_2', 'Control_3' as one group, and the three heat-treated replicates as another. A subset of the top 20 genes, which includes g3083, g3081, g313, g1876, g1877, g1127, g285, g2376, g238, and g239, shows lower relative expression in the heat-treated samples (indicated by blue colors). The remaining genes (e.g., g2447, g274, g1439) show elevated expression under heat stress (indicated by red colors), with Control_1 potentially showing slightly higher baseline levels than other controls. This condition-specific expression pattern confirms the quality of the differential expression analysis.
+The resulting heatmap shows a separation of the data, with samples clustering into their respective treatment groups: control and heat-treated. The hierarchical clustering correctly identifies 'Control_1', 'Control_2', 'Control_3' as one group, and the three heat-treated replicates as another. A subset of the top 20 genes, which includes g3083, g3081, g313, g1876, g1877, g1127, g285, g2376, g238, and g239, shows lower relative expression in the heat-treated samples (indicated by blue colors). The remaining genes (e.g., g2447, g274, g1439) show elevated expression under heat stress (indicated by red colors), with Control_1 potentially showing slightly higher baseline levels than other controls. This condition-specific expression pattern suggests that the samples cluster according to condition.
 
 |Heatmap|
 |------|
@@ -104,6 +104,6 @@ MA and volcano plots confirmed the structure of differential expression:
 Figure 3a. MA plot of variance-stabilized expression data showing log2 fold change versus mean expression.
 Figure 3b. Volcano plot showing statistical significance (−log10 adjusted p-value) versus log2 fold change.
 
-Together, the MA and volcano plots indicate that heat stress induces a strong but selective transcriptional response. While most genes remain stable, a defined subset shows significant and biologically meaningful changes in expression, consistent with activation of specific stress-response pathways rather than a global shift in gene expression.
+Together, the MA and volcano plots indicate that heat stress is associated with changes in gene expression in a subset of genes. While most genes show relatively stable expression levels, a number of genes display significant up- or downregulation between conditions. These patterns suggest a condition-dependent transcriptional response; however, further functional analysis would be required to determine the biological pathways involved.
 
 
