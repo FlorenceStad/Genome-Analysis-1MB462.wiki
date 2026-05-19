@@ -1,13 +1,11 @@
-The fourth phase of the project focused on RNA-seq analysis to investigate gene expression differences between control and heat-treated samples. This included read alignment, gene quantification, and differential expression analysis.
+The fourth phase of the project focused on RNA-seq analysis to investigate gene expression differences between control and heat-treated samples. The workflow included read alignment to the reference genome, quantification of gene expression levels, and differential expression analysis to identify genes affected by heat stress.
 
-The aim was to identify genes affected by heat stress and relate these results to both genome annotation and functional interpretation of Chromosome 3.
+The aim was to identify transcriptional responses to heat stress and relate these findings to genome annotation and the functional interpretation of genes located on Chromosome 3.
 
 # 1. RNA-seq Processing and Mapping
-RNA-seq reads from control and heat-treated samples were mapped to the repeat-masked Chromosome 3 assembly using HISAT2. Only paired-end reads were used in downstream analyses.
+RNA-seq reads from control and heat-treated samples were mapped to the repeat-masked Chromosome 3 assembly using HISAT2. Initial quality control using FastQC and MultiQC showed high-quality RNA-seq data with no major adapter contamination, and therefore no additional trimming was required.
 
-Initial quality control using FastQC and MultiQC showed high-quality RNA-seq data with no major adapter contamination, and therefore no additional trimming was required.
-
-Reads were aligned using HISAT2 and processed into sorted BAM files using SAMtools for downstream analysis.
+Reads were processed into sorted BAM files using SAMtools for downstream analysis.
 
 Mapping statistics (HISAT2 alignment)
 
@@ -20,16 +18,14 @@ Mapping statistics (HISAT2 alignment)
 | Heat-treated_2 | 8.71% | 
 | Heat-treated_3 | 9.40% | 
 
-The low alignment rate is expected, as RNA-seq reads were mapped only to a single chromosome rather than a full genome. This reduces the proportion of mappable reads and limits the number of genes detectable in downstream analyses.
-
-This limitation also affects gene expression quantification and reduces sensitivity in detecting lowly expressed genes.
+The low alignment rate (~8–9%) reflects the fact that RNA-seq reads were mapped only to Chromosome 3 rather than a complete genome. As RNA transcripts originate from across the entire genome, most reads are expected to map outside the analyzed region. Consequently, this analysis represents a chromosome-specific expression profile rather than a whole-transcriptome analysis.
 
 ---
 
 # 2. Gene expression quantification
-Gene-level counts were generated using featureCounts based on the BRAKER3 annotation. Only reads overlapping annotated gene features were included.
+Gene-level read counts were generated using featureCounts based on the BRAKER3 annotation. Only reads overlapping annotated gene regions were included in the count matrix.
 
-Due to the limited genomic scope and low mapping rate, a relatively small fraction of reads could be assigned to genes, reducing overall count depth for expression analysis. The number of assigned reads per sample was relatively low, consistent with the low mapping rate, which may reduce statistical power in downstream analyses.
+Due to the chromosome-level scope of the reference and the low overall mapping rate, only a limited fraction of reads could be assigned to genes, resulting in low count depth across samples. This reduces statistical power for downstream differential expression analysis.
 
 ---
 
