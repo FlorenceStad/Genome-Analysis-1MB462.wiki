@@ -12,11 +12,9 @@ Results:
 - Bases masked: 192,562 bp
 - Percentage masked: 1.13%
 
-Only simple repeats were identified, while no major transposable element classes were detected. The low repeat content likely reflects limitations of the reference repeat database for this species.
+Only a small proportion of repeats was identified using the reference database, and no major transposable element classes were detected. However, this likely reflects limitations of the repeat library rather than true absence of repeats in the genome.
 
-The proportion of masked bases is very low (1.13%) compared to typical plant genomes, which suggests that the repeat content is likely underestimated. This is probably due to the use of a general Embryophyta repeat database, which may not capture species-specific repeats in Niphotrichum japonicum.
-
-Despite this limitation, the soft-masked genome was used for downstream gene prediction, as low-complexity regions were still appropriately masked.
+The low proportion of masked bases compared to typical plant genomes suggests that repeat content may be underestimated. Despite this limitation, the soft-masked genome was used for downstream gene prediction, as low-complexity regions were appropriately masked.
 
 ---
 
