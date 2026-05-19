@@ -1,7 +1,9 @@
 The second part of this project focused on genome assembly, polishing, and quality evaluation of the Chromosome 3 dataset. The workflow included de novo assembly using long-read sequencing data, short-read alignment for error correction, and final assessment of assembly quality and completeness.
 
 # 1. Genome Assembly 
-Genome assembly was performed using Flye, a de novo assembler designed for long-read sequencing data such as Nanopore. It constructs contigs using a repeat graph approach, allowing resolution of complex genomic regions.
+Genome assembly was performed using Flye, a de novo assembler designed for long-read sequencing data such as Nanopore. It constructs contigs using a repeat graph approach, allowing resolution of complex genomic regions. 
+
+No direct comparison between different assemblers was performed as only flye was used in this project. However, in general, different assemblers can produce varying results due to differences in algorithms, such as repeat graph construction, error correction strategies, and handling of long-read sequencing errors. Therefore, assemblies from different tools are not expected to be identical, even when using the same dataset.
 
 The resulting assembly represents a draft genome sequence that may still contain sequencing errors due to the intrinsic error rate of Nanopore reads.
 
