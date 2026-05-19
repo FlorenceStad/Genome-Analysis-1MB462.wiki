@@ -1,4 +1,4 @@
-The first part of this project focused on preprocessing of Illumina sequencing data. Quality control, trimming, and post-trimming evaluation were performed on the Chromosome 3 dataset. Whole genome data was also assessed in the initial quality control step, but downstream analyses focused on Chromosome 3 due to computational constraints.
+The first part of this project focused on preprocessing of sequencing data. Quality control, trimming, and post-trimming evaluation were performed on the Chromosome 3 dataset. Whole genome data was also assessed in the initial quality control step, but downstream analyses focused on Chromosome 3 due to computational constraints.
 
 # 0. Data organization and version control
 Raw sequencing data were accessed via symbolic links to the project storage directory:
