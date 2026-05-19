@@ -2,8 +2,6 @@ The fourth phase of the project focused on RNA-seq analysis to investigate gene 
 
 The aim was to identify genes affected by heat stress and relate these results to both genome annotation and functional interpretation of Chromosome 3.
 
----
-
 # 1. RNA-seq Processing and Mapping
 RNA-seq reads from control and heat-treated samples were mapped to the repeat-masked Chromosome 3 assembly using HISAT2. Only paired-end reads were used in downstream analyses.
 
