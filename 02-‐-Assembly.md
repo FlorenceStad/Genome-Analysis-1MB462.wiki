@@ -83,7 +83,7 @@ Results:
 - Missing: 90.1%
 - Total BUSCO groups searched: 1614
 
-The low BUSCO completeness is expected to some extent, as the analysis is based on a single chromosome rather than a complete genome. Since BUSCO genes are distributed across all chromosomes, many are not expected to be present in this dataset. However, the presence of complete BUSCO genes suggests that gene-containing regions on Chromosome 3 are well assembled.
+Compared to the public reference assembly, our assembly shows higher fragmentation and lower completeness, as indicated by the relatively low BUSCO scores. However, this is expected since our dataset represents only Chromosome 3 rather than a complete genome. Therefore, a direct quality comparison is not fully appropriate, but structural metrics suggest that the assembly is consistent and reliable at the chromosome level. 
 
 ---
 
