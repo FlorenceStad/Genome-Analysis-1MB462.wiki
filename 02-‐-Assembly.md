@@ -57,7 +57,7 @@ The QUAST analysis showed the following key metrics:
 | Total length (bp) | 16,991,439 | 17,023,506 |
 | Largest contig (bp) | 2,923,718 | 2,929,087 |
 | N50 (bp) | 1,699,407 | 1,702,741 |
-| GC 8% | 41,93 | 41,76 |
+| GC % | 41,93 | 41,76 |
 
 Only minor differences were observed between the two assemblies:
 - Slight increase in total assembly length (~32 kb)
@@ -66,6 +66,7 @@ Only minor differences were observed between the two assemblies:
 - No change in number of contigs
 
 These results indicate that polishing mainly improved base-level accuracy rather than altering the structural organization of the assembly, which is expected for Pilon-based correction.
+
 
 ---
 
