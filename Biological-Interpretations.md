@@ -33,10 +33,11 @@ The consistency between differential expression patterns, functional annotation,
 
 # Functional enrichment and pathway-level interpretation (GO and KEGG)
 
-GO and KEGG enrichment analyses did not identify any statistically significant terms or pathways after multiple testing correction. This is likely due to limited statistical power, driven by the chromosome-level scope and incomplete functional annotation. However, complementary KEGG ortholog frequency analysis revealed repeated representation of gene groups associated with photosynthesis (light-harvesting complexes), oxidative stress response (peroxidases), and signaling (protein kinases).
+GO and KEGG enrichment analyses did not identify any statistically significant terms or pathways after multiple testing correction. This is likely due to limited statistical power, driven by the chromosome-level scope and incomplete functional annotation. 
 
-Together, these results suggest that the heat stress response is functionally structured but distributed across multiple gene families rather than concentrated in specific enriched pathways, consistent with a broad transcriptional reprogramming.
+However, complementary KEGG ortholog frequency analysis revealed repeated representation of gene groups associated with photosynthesis (light-harvesting complexes), oxidative stress response (peroxidases), and signaling (protein kinases).
 
+Together, these results suggest that the heat stress response is functionally structured but distributed across multiple gene families rather than concentrated in specific enriched pathways.
 ---
 
 # Limitations
