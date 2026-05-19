@@ -25,47 +25,41 @@ The low alignment rate (~8–9%) reflects the fact that RNA-seq reads were mappe
 # 2. Gene expression quantification
 Gene-level read counts were generated using featureCounts based on the BRAKER3 annotation. Only reads overlapping annotated gene regions were included in the count matrix.
 
-Tabell
+Table: RNA-seq mapping and assignment summary
 
-| Metric | Flye | Pilon |
-| :--- | :--- | :--- |
-| Number of Contigs | 58 | 58 |
-| Total length (bp) | 16,991,439 | 17,023,506 |
-| Largest contig (bp) | 2,923,718 | 2,929,087 |
-| N50 (bp) | 1,699,407 | 1,702,741 |
-| GC % | 41,93 | 41,76 |
+Sample | Total alignments | Assigned reads | Assignment (%)
+-- | -- | -- | --
+Control_1 | 43.9M | 3.23M | 7.4%
+Control_2 | 44.3M | 2.87M | 6.5%
+Control_3 | 46.3M | 3.07M | 6.6%
+Heat_1 | 45.0M | 3.02M | 6.7%
+Heat_2 | 43.7M | 2.92M | 6.7%
+Heat_3 | 44.9M | 3.28M | 7.3%
 
-
-Due to the chromosome-level scope of the reference and the low overall mapping rate, only a limited fraction (6/7%) of reads could be assigned to genes, resulting in low count depth across samples. This reduces statistical power for downstream differential expression analysis.
+This summary of RNA-seq alignment and gene-level read assignment using HISAT2 and featureCounts. Assignment rates were consistently low (~6–7%), reflecting the chromosome-level scope of the reference annotation.
+ This reduces statistical power for downstream differential expression analysis.
 
 ---
 
 # 3. Differential expression analysis
-Differential expression analysis was performed using DESeq2. After normalization and filtering of low-expression genes, statistical testing identified:
+Differential expression analysis was performed using DESeq2. After normalization and filtering of lowly expressed genes, statistical testing identified 375 significantly upregulated and 380 significantly downregulated genes (adjusted p-value < 0.1), resulting in a total of approximately 755 differentially expressed genes.
 
-- 375 genes significantly upregulated under heat stress
-- 380 genes significantly downregulated
-- Total significant DEGs (padj < 0.1): ~755 genes
+The presence of a substantial number of DEGs suggests transcriptional differences between control and heat-treated samples. However, these results should be interpreted with caution due to the chromosome-level reference, low read assignment rates, and limited gene coverage, which may influence statistical power and detection sensitivity.
 
-The number of DEGs (~755) is relatively high considering that only a single chromosome was analyzed, suggesting that Chromosome 3 contains multiple genes responsive to heat stress. The balanced number of up- and downregulated genes suggests that heat stress induces a coordinated transcriptional reprogramming rather than a unidirectional response.
-
-This pattern is consistent with activation of stress-response pathways while simultaneously downregulating processes related to growth and normal cellular activity.
+Further functional analysis (e.g. GO or pathway enrichment) would be required to assess whether these genes represent coordinated biological responses to heat stress.
 
 ---
 
 # 4. Functional context of differential expression (from annotation integration)
+Integration of differentially expressed genes with functional annotation from eggNOG-mapper provides an overview of the functional categories represented in the DE gene set.
 
-Integration with functional annotation (eggNOG results from Section 03) shows that differentially expressed genes are enriched in regulatory and stress-related functions, including:
-- transcription factors (gene regulation)
-- protein kinases (signal transduction)
-- peroxidases (oxidative stress response)
-- transport and cytoskeletal proteins (cellular reorganization)
+The differentially expressed genes include proteins associated with regulatory functions such as transcription factors, signal transduction components including protein kinases, oxidative stress-related enzymes such as peroxidases, and proteins involved in transport and cytoskeletal organization.
 
-These functional categories are consistent with a heat stress response, where cells activate protective mechanisms, regulate transcriptional programs, and adjust metabolic and structural processes.
+These functions are commonly associated with cellular responses to environmental stress, including heat stress, and suggest activation of protective and regulatory mechanisms.
 
-A subset of DEGs also includes genes associated with RNA-mediated transposition, suggesting potential activation of mobile or repeat-related elements under stress conditions.
+A subset of DEGs includes genes with similarity to transposon-related or RNA-mediated mobile elements; however, this observation should be interpreted cautiously without dedicated transposable element analysis.
 
-Overall, the DEGs represent a biologically coherent response to heat stress, involving both regulatory and protective pathways.
+Overall, the DE gene set suggests involvement of stress-responsive and regulatory pathways, although further enrichment analysis would be required to confirm functional overrepresentation.
 
 ---
 
@@ -111,9 +105,5 @@ Figure 3a. MA plot of variance-stabilized expression data showing log2 fold chan
 Figure 3b. Volcano plot showing statistical significance (−log10 adjusted p-value) versus log2 fold change.
 
 Together, the MA and volcano plots indicate that heat stress induces a strong but selective transcriptional response. While most genes remain stable, a defined subset shows significant and biologically meaningful changes in expression, consistent with activation of specific stress-response pathways rather than a global shift in gene expression.
-
-
-
-
 
 
