@@ -13,7 +13,7 @@ Version control was implemented using Git to ensure reproducibility of all scrip
 # 1. Initial Quality Control
 Initial quality control of raw reads was performed using FastQC and summarized with MultiQC for both whole genome and Chromosome 3 datasets (Figure 1–2).
 
-Only paired-end reads (R1 and R2) were used in downstream analyses, as proper pairing improves alignment accuracy and reduces ambiguity in genome reconstruction. Unpaired reads were excluded.
+Only paired-end reads (R1 and R2) were used in downstream analyses, as  pairing improves alignment accuracy and reduces uncertainty in the genome reconstruction. Unpaired reads were excluded.
 
 Overall, both datasets showed high sequencing quality. Per base quality scores remained consistently Phred score > 30 across most of the read length, with a slight decline towards the 3’ ends, which is typical for Illumina sequencing.
 
