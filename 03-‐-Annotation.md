@@ -33,7 +33,7 @@ However, the RNA-seq mapping rate was relatively low (~8–9%), which likely lim
 # 3. Structural annotation with BRAKER3
 Structural annotation was performed using BRAKER3, which integrates GeneMark and AUGUSTUS for gene prediction based on genomic sequence and RNA-seq evidence.
 
-Initial runs combining RNA-seq and protein homology (ETP mode) failed due to optimization issues in AUGUSTUS. The final annotation was therefore performed using RNA-seq-supported prediction only (ET mode).
+Initial runs combining RNA-seq and protein homology (ETP mode) failed. The final annotation was therefore performed using RNA-seq-supported prediction only (ET mode).
 
 BRAKER3 produced:
 - 3,155 predicted genes
@@ -46,7 +46,7 @@ Overall, the resulting gene models represent a conservative but biologically pla
 ---
 
 # 4. Assessment of annotation completeness 
-BUSCO analysis was performed using the embryophyta_odb10 dataset (1,614 conserved orthologs). BUSCO assesses the presence of conserved single-copy orthologs expected in a given lineage.
+BUSCO analysis was used to evaluate the completeness of the BRAKER-derived gene annotation using the embryophyta_odb10 dataset (1,614 conserved single-copy orthologs). BUSCO assesses the presence of conserved genes expected within the Embryophyta lineage.
 
 Results:
 
@@ -56,29 +56,22 @@ Results:
 * Fragmented BUSCOs (F): 0.6%
 * Missing BUSCOs (M): 89.9%
 
-The low completeness reflects the chromosome-level scope of the dataset rather than full genome representation.
+The low completeness likely reflects a combination of biological and technical factors. Since the dataset represents a single chromosome rather than a complete genome, many BUSCO genes are expected to be absent. In addition, the annotation was performed using RNA-only (ET) mode in BRAKER3, without protein homology support, and was limited by a low RNA-seq mapping rate (~8–9%), resulting in reduced transcript evidence for gene prediction.
 
-This is likely due to several factors:
-
-* Low RNA-seq mapping rate (~8–9%), resulting in limited transcript support
-* Use of RNA-only annotation (ET mode), without protein homology support
-* Chromosome-level annotation rather than whole-genome annotation
-* Potential fragmentation or incompleteness of the assembly
-
-Overall, the annotation is incomplete and should be interpreted with caution. However, it may still be useful for exploratory analyses, particularly when focusing on expressed genes supported by RNA-seq data.
+Overall, the annotation is incomplete and should be interpreted with caution. However, it may still be useful for exploratory analyses of expressed genes supported by RNA-seq data.
 
 ---
 
 # 5. Functional Annotation of Predicted Proteins
 Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as Niphotrichum japonicum, where many genes lack direct experimental characterization.
 
-Protein sequences predicted by BRAKER3 were analyzed using a sensitive HMM-based search strategy to improve detection of distant homologs.
+Protein sequences predicted by BRAKER3 were analyzed using sequence similarity and orthology-based methods to identify potential functional homologs.
 
-A total of 3,833 protein-coding genes were predicted, of which 2,109 (~55%) were successfully assigned functional annotation using eggNOG-mapper. The remaining genes lacked annotation, likely due to limited representation of this species in reference databases.
+A total of 3,833 protein-coding genes were analyzed, of which 2,109 (~55%) were successfully assigned functional annotations using eggNOG-mapper. The remaining genes lacked annotation, likely due to limited representation in reference databases, as well as potential lineage-specific or poorly conserved sequences.
 
 The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
 
-Note that a substantial fraction of predicted genes remained unannotated, reflecting limitations in current databases and the evolutionary distance to well-characterized organisms. In addition, the absence of detailed quantitative summaries (e.g. distribution of functional categories) limits deeper functional interpretation.
+A substantial fraction of genes remained unannotated, reflecting both database limitations and evolutionary distance to well-characterized organisms.
 
 ## Gene Ontology (GO) annotation
 GO annotation showed that genes are distributed across broad biological process, molecular function, and cellular component categories, including the three main GO domains (biological process, molecular function, cellular component). Most assignments correspond to high-level functional categories rather than specific pathways:
