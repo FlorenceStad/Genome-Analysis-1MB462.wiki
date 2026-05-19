@@ -38,6 +38,7 @@ GO and KEGG enrichment analyses did not identify any statistically significant t
 However, complementary KEGG ortholog frequency analysis revealed repeated representation of gene groups associated with photosynthesis (light-harvesting complexes), oxidative stress response (peroxidases), and signaling (protein kinases).
 
 Together, these results suggest that the heat stress response is functionally structured but distributed across multiple gene families rather than concentrated in specific enriched pathways.
+
 ---
 
 # Limitations
