@@ -40,7 +40,9 @@ Figure 1. Frequency distribution of KEGG Orthologs among differentially expresse
 ---
 
 # Scaffold assembly with HiC data.
-The second additional analysis involved structural validation of the assembly using Hi-C sequencing data. Hi-C contact frequencies reflect physical proximity between genomic regions and can be used to assess large-scale genome structure and scaffold organization.
+The second additional analysis involved structural validation of the assembly using Hi-C sequencing data. Hi-C contact frequencies reflect physical proximity between genomic regions and can be used to assess large-scale genome structure and scaffold organization. Nanopore sequencing overcomes a major limitation of short-read sequencing by producing much longer reads, which improves assembly across repetitive and structurally complex genomic regions. 
+
+In Hi-C contact maps, incorrect joins or chromosome misassemblies are typically detected as disruptions, breaks, or off-diagonal interaction patterns instead of a continuous strong diagonal signal. Attempting to assemble scaffolds using Hi-C data alone would not produce a reliable genome assembly because Hi-C provides long-range interaction information but lacks sufficient base-level sequence information for accurate contig construction.
 
 Hi-C reads were processed and used with the YAHS scaffolding pipeline to generate scaffold-level assemblies from polished contigs. The resulting assembly (yahs.out_scaffolds_final.fa) represents contigs ordered and oriented based on chromatin contact frequencies. Hi-C scaffolding uses the principle that genomic regions that are physically close in the nucleus will have higher contact frequencies. This allows reconstruction of chromosome-scale structures from fragmented assemblies.
 
@@ -48,7 +50,7 @@ A contact matrix was generated using pairtools and cooler, followed by ICE norma
 
 The resulting Hi-C contact map shows a strong diagonal signal, indicating higher interaction frequencies between adjacent genomic regions, which is consistent with expected chromatin organization. Local interaction domains are also visible along the diagonal, suggesting structured higher-order organization.
 
-The balanced contact matrix was visualized in Python using standard scientific libraries (NumPy, Matplotlib). A log-transformation (log1p) was applied to improve contrast and highlight biologically relevant interaction patterns.
+The balanced contact matrix was visualized in Python using standard scientific libraries (NumPy, Matplotlib). A log-transformation (log1p) was applied to improve contrast and highlight biologically relevant interaction patterns. The largest contig/scaffold in the Hi-C–assisted assembly was larger than in the assembly without Hi-C data, reflecting improved long-range scaffolding and chromosome-scale organization.
 
 |HiC Heatmap|
 |------|
