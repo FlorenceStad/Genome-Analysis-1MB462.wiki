@@ -9,6 +9,8 @@ Genome assembly was performed using Flye, a de novo assembler designed for long-
 
 No direct comparison between different assemblers was performed as only flye was used in this project. However, in general, different assemblers can produce varying results due to differences in algorithms, such as repeat graph construction, error correction strategies, and handling of long-read sequencing errors. Therefore, assemblies from different tools are not expected to be identical, even when using the same dataset.
 
+K-mers are short DNA subsequences of length k that are used by many genome assemblers to construct de Bruijn graphs. Small k-mers improve graph connectivity and allow assembly in low-coverage regions, but they may increase ambiguity and incorrectly merge repetitive regions. Large k-mers improve specificity and help resolve repeats, but they require higher sequencing coverage and are more sensitive to sequencing errors. Therefore, k-mer size selection represents a balance between sensitivity and assembly accuracy.
+
 The resulting assembly represents a draft genome sequence that may still contain sequencing errors due to the intrinsic error rate of Nanopore reads.
 
 Assembly statistics:
@@ -71,7 +73,8 @@ Only minor differences were observed between the two assemblies:
 - Small increase in largest contig size
 - No change in number of contigs
 
-These results indicate that polishing primarily improved base-level accuracy rather than altering the structural organization of the assembly, which is expected for Pilon-based correction.
+Ideally, a chromosome-scale assembly would contain a single contig representing the complete chromosome sequence. However, due to repetitive regions, sequencing errors, and limitations of long-read assembly, fragmented assemblies are common. In this project, 58 contigs were obtained. These results indicate that polishing primarily improved base-level accuracy rather than altering the structural organization of the assembly, which is expected for Pilon-based correction.
+
 
 ---
 
