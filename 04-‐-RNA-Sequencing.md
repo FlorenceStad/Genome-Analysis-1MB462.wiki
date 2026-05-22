@@ -1,3 +1,7 @@
+### **The extra analysis questions 19-27 are answered in the following text**
+
+---
+
 The fourth phase of the project focused on RNA-seq analysis to investigate gene expression differences between control and heat-treated samples. The workflow included read alignment to the reference genome, quantification of gene expression levels, and differential expression analysis to identify genes affected by heat stress.
 
 The aim was to identify transcriptional responses to heat stress and relate these findings to genome annotation and the functional interpretation of genes located on Chromosome 3.
