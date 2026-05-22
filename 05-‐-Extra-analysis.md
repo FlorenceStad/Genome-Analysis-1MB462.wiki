@@ -20,12 +20,9 @@ The lack of GO enrichment is likely due to a combination of factors, the biggest
 
 ## KEGG pathway enrichment analysis
 
-KEGG-based analysis was performed using eggNOG-derived KEGG Ortholog (KO) derived from eggNOG. A gene-to-KO mapping was constructed and tested for enrichment using standard over-representation analysis (clusterProfiler). Similar to GO analysis, no statistically significant KEGG pathways were identified after multiple testing correction (clusterProfiler enrichment test, adjusted p-value < 0.05). 
+KEGG pathway enrichment analysis was performed using KEGG Ortholog (KO) assignments derived from eggNOG-mapper. Gene-to-KO mappings were analyzed using over-representation analysis with clusterProfiler. Similar to GO analysis, no statistically significant KEGG pathways were identified after multiple testing correction (clusterProfiler enrichment test, adjusted p-value < 0.05). 
 
 This indicates that the heat stress response on Chromosome 3 is not driven by a small number of strongly enriched metabolic or signaling pathways.
-
-## KEGG ortholog frequency analysis
-KEGG pathway enrichment analysis was performed using KEGG Ortholog (KO) assignments derived from eggNOG-mapper. Gene-to-KO mappings were analyzed using over-representation analysis with clusterProfiler. No statistically significant KEGG pathway enrichment was detected after multiple testing correction (adjusted p-value < 0.05).
 
 To further explore potential functional patterns, a descriptive frequency analysis of KEGG orthologs among DEGs was performed. This revealed recurrent annotation of several KO groups, including photosynthesis-related (LHCB-associated), oxidative stress-related (peroxidases), and signal transduction-related protein kinases.
 
