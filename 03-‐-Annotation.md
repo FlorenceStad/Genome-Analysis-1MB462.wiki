@@ -1,4 +1,4 @@
-### **The extra analysis questions 15-22 are answered in the following text**
+### **The extra analysis questions 15-18 are answered in the following text**
 
 ---
 
