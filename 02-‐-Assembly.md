@@ -1,3 +1,7 @@
+### **The extra analysis questions 7-14 are answered in the following text**
+
+---
+
 The second part of this project focused on genome assembly, polishing, and quality evaluation of the Chromosome 3 dataset. The workflow included de novo assembly using long-read sequencing data, short-read alignment for error correction, and final assessment of assembly quality and completeness.
 
 # 1. Genome Assembly 
