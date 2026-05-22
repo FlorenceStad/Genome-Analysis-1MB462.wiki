@@ -76,8 +76,9 @@ A total of 3,833 protein-coding genes were analyzed, of which 2,109 (~55%) were 
 
 The annotation output included Gene Ontology (GO) terms, KEGG pathway assignments, Pfam domains, and orthologous group classifications.
 
-A substantial fraction of genes remained unannotated, reflecting both database limitations and evolutionary distance to well-characterized organisms.
+An other proportion of predicted genes remained annotated as hypothetical proteins or lacked functional annotation altogether. This is common in non-model organisms because many genes do not have close homologs in existing reference databases, or because predicted gene models are incomplete. In addition, lineage-specific genes and rapidly evolving sequences may lack recognizable conserved domains. The problem could be addressed by improving genome completeness, increasing RNA-seq coverage, incorporating protein-homology-supported annotation methods, and using additional functional databases or experimental validation approaches.
 
+Compared to the published reference annotation, substantially fewer genes and complete BUSCOs were detected in this project. This difference is expected because only Chromosome 3 was analyzed rather than the complete genome, and the annotation relied on limited RNA-seq support without protein-homology-assisted prediction. Consequently, the resulting annotation is more fragmented and less complete than the published annotation
 
 ## Gene Ontology (GO) annotation
 GO annotation assigned predicted proteins to functional categories within the three main GO domains: biological process, molecular function, and cellular component. Many annotations corresponded to high-level or generic GO terms, indicating that a large fraction of genes could not be assigned to specific functional roles.
