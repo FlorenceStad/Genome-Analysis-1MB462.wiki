@@ -53,6 +53,8 @@ Differentially expressed genes were primarily sorted based on adjusted p-value a
 
 The presence of a substantial number of DEGs suggests transcriptional differences between control and heat-treated samples. However, these results should be interpreted with caution due to the chromosome-level reference, low read assignment rates, and limited gene coverage, which may influence statistical power and detection sensitivity.
 
+Differences between our results and those reported in the published study may result from the use of only Chromosome 3 rather than a complete genome, lower read assignment rates, incomplete annotation, and reduced transcript coverage. In addition, differences in preprocessing methods, filtering thresholds, normalization strategies, and statistical criteria may influence the number and identity of detected differentially expressed genes.
+
 Differences in read coverage across the genome likely reflect variation in gene expression levels, with highly expressed genes showing higher coverage than weakly expressed or inactive genes. Uneven coverage may also result from differences in transcript abundance, gene length, RNA composition, or incomplete annotation of Chromosome 3. Further functional analysis (e.g. GO or pathway enrichment) would be required to assess whether these genes represent coordinated biological responses to heat stress.
 
 ---
