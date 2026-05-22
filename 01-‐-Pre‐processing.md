@@ -19,7 +19,7 @@ Initial quality control of raw reads was performed using FastQC and summarized w
 
 Only paired-end reads (R1 and R2 together) were used in the downstream analyses, this as they improve the accuracy of read alignment and make genome reconstruction more reliable. Unpaired reads were excluded.
 
-Overall, both datasets showed high sequencing quality. The per base quality scores remained consistently Phred score > 30 across most of the read length, with a slight decline towards the 3’ ends, which is typical for Illumina sequencing.
+Overall, both datasets showed high sequencing quality. The per base quality scores remained consistently Phred score > 30 across most of the read length. The minor FastQC warnings observed were mainly related to the expected decline in base quality towards the 3’ ends of Illumina reads. Such warnings are common in high-throughput sequencing data and can arise from decreased sequencing accuracy in later sequencing cycles. If left uncorrected, low-quality bases may reduce mapping accuracy and negatively affect downstream analyses such as genome assembly and variant calling. 
 
 No significant adapter contamination was detected, and GC content distributions were stable and approximately normal, suggesting minimal technical bias or contamination.
 
@@ -44,7 +44,7 @@ MultiQC summary of adapter content for (a) whole genome and (b) Chromosome 3 dat
 --- 
 
 # 2. Trimming and Quality Control
-Reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. The quality trimming was performed using the following Trimmomatic parameters: SLIDINGWINDOW:4:20 and MINLEN:50. A sliding window of 4 bases was used to scan the reads, and trimming was triggered when the average Phred quality within the window dropped below 20. In addition, reads shorter than 50 bp after trimming were discarded. These thresholds were chosen to remove low-quality regions while retaining the majority of high-quality reads, ensuring a balance between data quality and read retention for downstream assembly and mapping.
+Reads were trimmed using Trimmomatic to remove adapter sequences and low-quality bases. The quality trimming was performed using the following Trimmomatic parameters: SLIDINGWINDOW:4:20 and MINLEN:50. No separate LEADING or TRAILING trimming thresholds were applied. A sliding window of 4 bases was used to scan the reads, and trimming was triggered when the average Phred quality within the window dropped below 20. In addition, reads shorter than 50 bp after trimming were discarded. These thresholds were chosen to remove low-quality regions while retaining the majority of high-quality reads, ensuring a balance between data quality and read retention for downstream assembly and mapping.
 
 Post-trimming quality was evaluated using FastQC to assess improvements in read quality.
 
@@ -55,7 +55,9 @@ The trimming statistics:
 - Reverse only surviving: 401,084 (1.91%)  
 - Dropped pairs: 126,758 (0.60%)
 
-The high retention rate indicates that the raw data were of good quality, requiring only minimal filtering. Post-trimming analysis showed improved per-base quality and reduced quality drop at read ends, with negligible adapter contamination.
+The high retention rate indicates that the raw data were of good quality, requiring only minimal filtering. Post-trimming analysis showed improved per-base quality and reduced quality drop at read ends, with negligible adapter contamination. 
+
+Removing low-quality and very short reads improves the reliability of downstream analyses such as read mapping and genome assembly by reducing sequencing errors and false alignments. However, excessive trimming can reduce sequencing depth and potentially remove biologically relevant information. In this dataset, only a small fraction of reads was discarded, so the impact on coverage is expected to be minimal.
 
 Whole genome data was not further processed after initial QC due to focus on Chromosome 3.
 
