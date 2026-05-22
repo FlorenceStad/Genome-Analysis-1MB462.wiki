@@ -42,10 +42,14 @@ Heat_3 | 44.9M | 3.28M | 7.3%
 
 This summary of RNA-seq alignment and gene-level read assignment using HISAT2 and featureCounts. Assignment rates were consistently low (~6–7%), reflecting the chromosome-level scope of the reference annotation. This reduces statistical power for downstream differential expression analysis.
 
+Statistical power could be improved by using a complete reference genome instead of a single chromosome, increasing sequencing depth, improving annotation quality, increasing the number of biological replicates, and obtaining higher RNA-seq mapping rates. Improved transcript evidence and more comprehensive functional annotation would also strengthen downstream analyses. 
+
 ---
 
 # 3. Differential expression analysis
-Differential expression analysis was performed using DESeq2. After normalization and filtering of lowly expressed genes, statistical testing identified 375 significantly upregulated and 380 significantly downregulated genes (adjusted p-value < 0.1), resulting in a total of approximately 755 differentially expressed genes. Normalization is required to account for differences in sequencing depth and library composition between samples. DESeq2 performs internal normalization using size factors derived from the median ratio method, allowing gene expression levels to be compared across samples.
+Differential expression analysis was performed using DESeq2. After normalization and filtering of lowly expressed genes, statistical testing identified 375 significantly upregulated and 380 significantly downregulated genes (adjusted p-value < 0.1), resulting in a total of approximately 755 differentially expressed genes. 
+
+Differentially expressed genes were primarily sorted based on adjusted p-value and log2 fold change. Adjusted p-values were used to control for false discovery rate due to multiple testing, while fold change provided information about the magnitude and direction of expression differences. Furthermore, normalization is required to account for differences in sequencing depth and library composition between samples. DESeq2 performs internal normalization using size factors derived from the median ratio method, allowing gene expression levels to be compared across samples. 
 
 The presence of a substantial number of DEGs suggests transcriptional differences between control and heat-treated samples. However, these results should be interpreted with caution due to the chromosome-level reference, low read assignment rates, and limited gene coverage, which may influence statistical power and detection sensitivity.
 
@@ -111,4 +115,4 @@ Figure 3b. Volcano plot showing statistical significance (−log10 adjusted p-va
 
 Together, the MA and volcano plots indicate that heat stress is associated with changes in gene expression in a subset of genes. While most genes show relatively stable expression levels, a number of genes display significant up- or downregulation between conditions. These patterns suggest a condition-dependent transcriptional response; however, further functional analysis would be required to determine the biological pathways involved.
 
-
+However, the distribution of read counts per gene was highly skewed, with many genes showing low counts and a smaller subset showing very high expression levels, which is typical for RNA-seq data. Most predicted genes showed little or no detectable expression under the tested conditions. Genes with only a few counts may represent transcriptional noise; therefore, low-count genes were filtered before differential expression analysis. In practice, genes with consistently low counts across all samples are generally not considered reliably expressed.
