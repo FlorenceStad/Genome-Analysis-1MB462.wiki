@@ -67,6 +67,7 @@ Overall, the annotation is incomplete and should be interpreted with caution. Ho
 ---
 
 # 5. Functional Annotation of Predicted Proteins
+
 Functional annotation was performed using eggNOG-mapper, which assigns functional information to predicted proteins based on orthology relationships. This approach is particularly useful for non-model organisms such as Niphotrichum japonicum, where many genes lack direct experimental characterization.
 
 Protein sequences predicted by BRAKER3 were analyzed using sequence similarity and orthology-based methods to identify potential functional homologs.
@@ -77,6 +78,7 @@ The annotation output included Gene Ontology (GO) terms, KEGG pathway assignment
 
 A substantial fraction of genes remained unannotated, reflecting both database limitations and evolutionary distance to well-characterized organisms.
 
+
 ## Gene Ontology (GO) annotation
 GO annotation assigned predicted proteins to functional categories within the three main GO domains: biological process, molecular function, and cellular component. Many annotations corresponded to high-level or generic GO terms, indicating that a large fraction of genes could not be assigned to specific functional roles.
 
@@ -85,3 +87,5 @@ Only a subset of genes could be assigned to KEGG pathways or enzyme classificati
 
 ## Functional categories and biological relevance
 Overall, functional annotation provides a broad overview of gene content and allows general classification of predicted proteins. However, pathway-level interpretation remains limited due to incomplete annotation coverage, which is common in non-model plant species.
+
+The annotation pipeline detected several feature types, including repetitive regions, protein-coding genes, alternative transcripts, conserved protein domains, orthologs, Gene Ontology terms, and KEGG pathway assignments. Predictions supported by RNA-seq evidence and strong homology to known proteins are generally considered more reliable than unsupported ab initio predictions. Functional annotations based on conserved domains or orthology relationships are also typically more trustworthy than annotations assigned only from weak sequence similarity. Due to the relatively low RNA-seq mapping rate and lack of protein-homology-supported BRAKER prediction (ETP mode), some predicted genes may represent incomplete or inaccurate models.
