@@ -40,15 +40,15 @@ Heat_1 | 45.0M | 3.02M | 6.7%
 Heat_2 | 43.7M | 2.92M | 6.7%
 Heat_3 | 44.9M | 3.28M | 7.3%
 
-This summary of RNA-seq alignment and gene-level read assignment using HISAT2 and featureCounts. Assignment rates were consistently low (~6–7%), reflecting the chromosome-level scope of the reference annotation.
- This reduces statistical power for downstream differential expression analysis.
+This summary of RNA-seq alignment and gene-level read assignment using HISAT2 and featureCounts. Assignment rates were consistently low (~6–7%), reflecting the chromosome-level scope of the reference annotation. This reduces statistical power for downstream differential expression analysis.
 
 ---
 
 # 3. Differential expression analysis
-Differential expression analysis was performed using DESeq2. After normalization and filtering of lowly expressed genes, statistical testing identified 375 significantly upregulated and 380 significantly downregulated genes (adjusted p-value < 0.1), resulting in a total of approximately 755 differentially expressed genes.
+Differential expression analysis was performed using DESeq2. After normalization and filtering of lowly expressed genes, statistical testing identified 375 significantly upregulated and 380 significantly downregulated genes (adjusted p-value < 0.1), resulting in a total of approximately 755 differentially expressed genes. Normalization is required to account for differences in sequencing depth and library composition between samples. DESeq2 performs internal normalization using size factors derived from the median ratio method, allowing gene expression levels to be compared across samples.
 
 The presence of a substantial number of DEGs suggests transcriptional differences between control and heat-treated samples. However, these results should be interpreted with caution due to the chromosome-level reference, low read assignment rates, and limited gene coverage, which may influence statistical power and detection sensitivity.
+
 
 Further functional analysis (e.g. GO or pathway enrichment) would be required to assess whether these genes represent coordinated biological responses to heat stress.
 
